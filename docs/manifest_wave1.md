@@ -5,56 +5,101 @@ cost 5, no pact (the Power Creep conquerors' pact was the price that
 let them sit ABOVE the 5-drop band — these sit IN it: 4/1, 4/3, 3/4,
 3/4, 3/4). The set stands alone: no card asks for a second colour.
 
-This manifest is written to be used in a FRESH session that knows
-nothing about the set: the initial prompt sets the rules, and every
-card prompt below is self-contained — it begins with the card's guid,
-names the file to save, and carries its own style and palette.
+The whole brief for the image model is the ONE block below — written
+for a fresh session that knows nothing about the set. Paste it whole;
+every card entry carries its guid (the filename), its description text
+and its own palette and scene.
 
-## The initial prompt (paste this first)
+## The brief — paste this once
 
 ```text
-You generate card artwork for a print-and-play card game. You will
-receive five prompts, one at a time. For each prompt:
+You generate card artwork for a print-and-play card game: the set
+"Cacao — the Americas" (Fantasy Fire Siege). Five cards follow.
+Generate exactly one image per card.
 
-- Generate exactly ONE image.
-- The prompt begins with an id (a guid). That id is the filename:
-  save the image as <id>.webp — PNG or JPEG is also fine, it is
+Rules for every image:
+- Each card entry begins with "guid <uuid>". That guid is the filename:
+  save the image as <guid>.webp — PNG or JPEG is also fine, it is
   converted on landing. Nothing else goes in the name.
-- Landscape 800 × 600, opaque (no transparency).
-- Follow the prompt's style and palette exactly; the scene is the
-  whole picture — no card frame, no text anywhere in the image.
-```
+- Landscape 800 x 600, opaque (no transparency).
+- Style, always: painterly fantasy card art in the style of classical
+  historical illustration — oil-painting brushwork, muted earth tones,
+  one strong warm light source, cinematic composition, quiet and epic.
+  No text, no letters, no numbers, no border, no frame, no signature.
+  The scene is the whole picture.
 
-## The five prompts
+--- 1 · guid 5697fccd-dabd-417f-8777-f0ba0dfd2863 ---
+Card: Legendary Conqueror, Red. Creature — Conqueror, faction Red
+Banner (the nations of the plains). Cost 5, attack 4, defence 1, rare.
+Rules text: "Dual attack." (on the day it arrives, it deals double
+damage to the enemy castle).
+Flavour: "He does not count his warriors. The drums do it for him."
+Palette: buckskin, copper, turquoise, war paint, feathered banners,
+prairie dust and dusk fires.
+Scene: a plains war leader lands before a shield line at dusk —
+feathered war bonnet, copper breastplate, one raised lance splitting a
+storm sky, war drums and embers in the rain.
+Save as 5697fccd-dabd-417f-8777-f0ba0dfd2863.webp
 
-### 1 · Legendary Conqueror, Red — Red Banner · 5 mana · 4/1 · rare
+--- 2 · guid 149e8543-5e9b-48fe-91d9-30dd7924900b ---
+Card: Legendary Conqueror, Shadow. Creature — Conqueror, faction Dark
+Legion (the Mexica death court on its lake). Cost 5, attack 4, defence
+3, rare.
+Rules text: "Deadly. Fallen: Put two 1/1 Skeleton tokens onto your
+board." (when a spell kills it, it strikes the castle; when it dies,
+two skeletons rise).
+Flavour: "They built their city on his lake. The lake still answers."
+Palette: obsidian black, jade green, bone white, marigold light on
+volcanic stone.
+Scene: a fallen emperor in jade and quetzal feathers stands on the
+flooded temple step of his sunken capital at night, marigold light on
+obsidian, two skeleton courtiers rising from the black water beside
+him.
+Save as 149e8543-5e9b-48fe-91d9-30dd7924900b.webp
 
-```text
-5697fccd-dabd-417f-8777-f0ba0dfd2863 — Painterly fantasy card art in the style of classical historical illustration: oil-painting brushwork, muted earth tones, one strong warm light source, cinematic composition, quiet and epic. No text, no letters, no numbers, no border, no frame, no signature. Landscape 800 × 600. Faction: Red Banner — buckskin, copper, turquoise, war paint, feathered banners, prairie dust and dusk fires. Scene: a plains war leader lands before a shield line at dusk — feathered war bonnet, copper breastplate, one raised lance splitting a storm sky, war drums and embers in the rain. Save as 5697fccd-dabd-417f-8777-f0ba0dfd2863.webp.
-```
+--- 3 · guid 47a3a512-a678-407c-bd38-804287f45dae ---
+Card: Legendary Conqueror, Beast. Creature — Conqueror, faction Gaian
+(the Maya forest cities). Cost 5, attack 3, defence 4, rare.
+Rules text: "Overrun, sanctuary." (its attack cannot be reduced; enemy
+spells cannot target it the day after it arrives).
+Flavour: "The stone cities sleep under the green. The green is not
+asleep."
+Palette: limestone grey under jungle green, mist, mossy causeways,
+quetzal-feather green.
+Scene: a giant jaguar wearing a jade collar walks a mossy stone
+causeway out of the jungle toward a limestone pyramid gate, mist and
+the smoke of one torch.
+Save as 47a3a512-a678-407c-bd38-804287f45dae.webp
 
-### 2 · Legendary Conqueror, Shadow — Dark Legion · 5 mana · 4/3 · rare
+--- 4 · guid 82350690-c475-4d06-92b0-7fb93e82b385 ---
+Card: Legendary Conqueror, Blue. Creature — Conqueror, faction House
+of Nobles (the Brethren of the Coast — the pirates). Cost 5, attack 3,
+defence 4, rare.
+Rules text: "Ranged. Arrival: Put two 1/1 Corsair tokens onto your
+board." (spells that target it cost 1 more; two corsairs join the
+board the day it arrives).
+Flavour: "No flag flies over her deck but her own, and every port has
+paid for it."
+Palette: weathered oak, salt-stained canvas, teal water, pearl sky,
+cannon smoke.
+Scene: a woman privateer on the quarterdeck of a brigantine under her
+own black flag, two crew at the rail behind her, teal sea and cannon
+smoke at first light.
+Save as 82350690-c475-4d06-92b0-7fb93e82b385.webp
 
-```text
-149e8543-5e9b-48fe-91d9-30dd7924900b — Painterly fantasy card art in the style of classical historical illustration: oil-painting brushwork, muted earth tones, one strong warm light source, cinematic composition, quiet and epic. No text, no letters, no numbers, no border, no frame, no signature. Landscape 800 × 600. Faction: Dark Legion — obsidian black, jade green, bone white, marigold light on volcanic stone. Scene: a fallen emperor in jade and quetzal feathers stands on the flooded temple step of his sunken capital at night, marigold light on obsidian, two skeleton courtiers rising from the black water beside him. Save as 149e8543-5e9b-48fe-91d9-30dd7924900b.webp.
-```
-
-### 3 · Legendary Conqueror, Beast — Gaian · 5 mana · 3/4 · rare
-
-```text
-47a3a512-a678-407c-bd38-804287f45dae — Painterly fantasy card art in the style of classical historical illustration: oil-painting brushwork, muted earth tones, one strong warm light source, cinematic composition, quiet and epic. No text, no letters, no numbers, no border, no frame, no signature. Landscape 800 × 600. Faction: Gaian — limestone grey under jungle green, mist, mossy causeways, quetzal-feather green. Scene: a giant jaguar wearing a jade collar walks a mossy stone causeway out of the jungle toward a limestone pyramid gate, mist and the smoke of one torch. Save as 47a3a512-a678-407c-bd38-804287f45dae.webp.
-```
-
-### 4 · Legendary Conqueror, Blue — House of Nobles · 5 mana · 3/4 · rare
-
-```text
-82350690-c475-4d06-92b0-7fb93e82b385 — Painterly fantasy card art in the style of classical historical illustration: oil-painting brushwork, muted earth tones, one strong warm light source, cinematic composition, quiet and epic. No text, no letters, no numbers, no border, no frame, no signature. Landscape 800 × 600. Faction: House of Nobles — weathered oak, salt-stained canvas, teal water, pearl sky, cannon smoke. Scene: a woman privateer on the quarterdeck of a brigantine under her own black flag, two crew at the rail behind her, teal sea and cannon smoke at first light. Save as 82350690-c475-4d06-92b0-7fb93e82b385.webp.
-```
-
-### 5 · Legendary Conqueror, White — Empire · 5 mana · 3/4 · rare
-
-```text
-ab3fe4b8-0695-46fb-af4c-aa87f026ff8d — Painterly fantasy card art in the style of classical historical illustration: oil-painting brushwork, muted earth tones, one strong warm light source, cinematic composition, quiet and epic. No text, no letters, no numbers, no border, no frame, no signature. Landscape 800 × 600. Faction: Empire — dusty ivory, brass, a badge-star's silver, noon heat on a dirt street. Scene: a frontier marshal in a dusty ivory coat stands alone in an empty dirt street at noon, a brass star on her coat, two deputies waiting in the far doorways, heat shimmer. Save as ab3fe4b8-0695-46fb-af4c-aa87f026ff8d.webp.
+--- 5 · guid ab3fe4b8-0695-46fb-af4c-aa87f026ff8d ---
+Card: Legendary Conqueror, White. Creature — Conqueror, faction Empire
+(the law of the West). Cost 5, attack 3, defence 4, rare.
+Rules text: "Focussed strike. Arrival: Put two 1/1 Soldier tokens onto
+your board." (its damage to the castle cannot be prevented; two
+soldiers join the board the day it arrives).
+Flavour: "Where her warrant is nailed, the town is already quiet."
+Palette: dusty ivory, brass, a badge-star's silver, noon heat on a
+dirt street.
+Scene: a frontier marshal in a dusty ivory coat stands alone in an
+empty dirt street at noon, a brass star on her coat, two deputies
+waiting in the far doorways, heat shimmer.
+Save as ab3fe4b8-0695-46fb-af4c-aa87f026ff8d.webp
 ```
 
 ## Landing a row (when its image comes back)
