@@ -1,4 +1,4 @@
-# Cacao — wave one: the manifest (the five Legendary Conquerors)
+# Cacao — wave one: the manifest (the five Conquerors)
 
 Five cards (the first batch): one per faction, all rare creatures at
 cost 5, no pact (the Power Creep conquerors' pact was the price that
@@ -29,7 +29,7 @@ Rules for every image:
   The scene is the whole picture.
 
 --- 1 · guid 5697fccd-dabd-417f-8777-f0ba0dfd2863 ---
-Card: Legendary Conqueror, Red. Creature — Conqueror, faction Red
+Card: Red. Creature — Conqueror, faction Red
 Banner (the nations of the plains). Cost 5, attack 4, defence 1, rare.
 Rules text: "Dual attack." (on the day it arrives, it deals double
 damage to the enemy castle).
@@ -42,7 +42,7 @@ storm sky, war drums and embers in the rain.
 Save as 5697fccd-dabd-417f-8777-f0ba0dfd2863.webp
 
 --- 2 · guid 149e8543-5e9b-48fe-91d9-30dd7924900b ---
-Card: Legendary Conqueror, Shadow. Creature — Conqueror, faction Dark
+Card: Shadow. Creature — Conqueror, faction Dark
 Legion (the Mexica death court on its lake). Cost 5, attack 4, defence
 3, rare.
 Rules text: "Deadly. Fallen: Put two 1/1 Skeleton tokens onto your
@@ -58,7 +58,7 @@ him.
 Save as 149e8543-5e9b-48fe-91d9-30dd7924900b.webp
 
 --- 3 · guid 47a3a512-a678-407c-bd38-804287f45dae ---
-Card: Legendary Conqueror, Beast. Creature — Conqueror, faction Gaian
+Card: Beast. Creature — Conqueror, faction Gaian
 (the Maya forest cities). Cost 5, attack 3, defence 4, rare.
 Rules text: "Overrun, sanctuary." (its attack cannot be reduced; enemy
 spells cannot target it the day after it arrives).
@@ -72,7 +72,7 @@ the smoke of one torch.
 Save as 47a3a512-a678-407c-bd38-804287f45dae.webp
 
 --- 4 · guid 82350690-c475-4d06-92b0-7fb93e82b385 ---
-Card: Legendary Conqueror, Blue. Creature — Conqueror, faction House
+Card: Blue. Creature — Conqueror, faction House
 of Nobles (the Brethren of the Coast — the pirates). Cost 5, attack 3,
 defence 4, rare.
 Rules text: "Ranged. Arrival: Put two 1/1 Corsair tokens onto your
@@ -88,7 +88,7 @@ smoke at first light.
 Save as 82350690-c475-4d06-92b0-7fb93e82b385.webp
 
 --- 5 · guid ab3fe4b8-0695-46fb-af4c-aa87f026ff8d ---
-Card: Legendary Conqueror, White. Creature — Conqueror, faction Empire
+Card: White. Creature — Conqueror, faction Empire
 (the law of the West). Cost 5, attack 3, defence 4, rare.
 Rules text: "Focussed strike. Arrival: Put two 1/1 Soldier tokens onto
 your board." (its damage to the castle cannot be prevented; two

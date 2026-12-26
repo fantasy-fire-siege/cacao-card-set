@@ -34,7 +34,7 @@ arrived, and the century after it.
 - **Rares are scarce**; every faction can defend; every card is
   meaningful.
 
-## Wave one — the five Legendary Conquerors, and who goes where
+## Wave one — the five Conquerors, and who goes where
 
 Power Creep's five heroes come back as single-colour versions of
 themselves — the pact is gone, so each sits inside the 5-drop band
@@ -43,8 +43,8 @@ their factions; Cacao gives each its dress:
 
 | Hero | Faction | The dress here |
 |---|---|---|
-| Legendary Conqueror, Red | Red Banner | the nations' war leader — the storm that lands twice on its first day |
-| Legendary Conqueror, Shadow | Dark Legion | the death court's last emperor — the city built on his lake still answers |
-| Legendary Conqueror, Beast | Gaian | the jaguar of the forest cities — the green is not asleep |
-| Legendary Conqueror, Blue | House of Nobles | the privateer — no flag but her own, and a crew at her back |
-| Legendary Conqueror, White | Empire | the law of the West — where her warrant is nailed, the town is already quiet |
+| Red | Red Banner | the nations' war leader — the storm that lands twice on its first day |
+| Shadow | Dark Legion | the death court's last emperor — the city built on his lake still answers |
+| Beast | Gaian | the jaguar of the forest cities — the green is not asleep |
+| Blue | House of Nobles | the privateer — no flag but her own, and a crew at her back |
+| White | Empire | the law of the West — where her warrant is nailed, the town is already quiet |
