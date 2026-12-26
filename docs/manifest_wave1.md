@@ -26,7 +26,13 @@ Rules for every image:
   historical illustration — oil-painting brushwork, muted earth tones,
   one strong warm light source, cinematic composition, quiet and epic.
   No text, no letters, no numbers, no border, no frame, no signature.
-  The scene is the whole picture.
+  Platform-safe (the printed faces are uploaded to Roblox, whose
+  Community Standards moderate uploaded images): no blood, no wounds,
+  no bodies, no gore, no dismemberment, no cruelty to animals, no
+  nudity, no sexual or romantic content, no alcohol, no gambling;
+  violence only as period action at rest — a drawn weapon, a charge,
+  nobody is hurt; death only as symbol or rite (skeletons, a gesture
+  over stone, marigold light). The scene is the whole picture.
 
 --- 1 · guid 5697fccd-dabd-417f-8777-f0ba0dfd2863 ---
 Card: War Drum, Red. Creature — Conqueror, faction Red
