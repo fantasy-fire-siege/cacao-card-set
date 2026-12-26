@@ -1,0 +1,102 @@
+[
+  {
+    "guid": "5697fccd-dabd-417f-8777-f0ba0dfd2863",
+    "name": "Legendary Conqueror, Red",
+    "faction": "redBanner",
+    "type": "Creature",
+    "typeLine": "Creature — Conqueror",
+    "subType": "Conqueror",
+    "subTypes": [
+      "Conqueror"
+    ],
+    "cost": 5,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "4",
+    "defense": "1",
+    "ruleText": "Dual attack.",
+    "flavorText": "He does not count his warriors. The drums do it for him.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "149e8543-5e9b-48fe-91d9-30dd7924900b",
+    "name": "Legendary Conqueror, Shadow",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature — Conqueror",
+    "subType": "Conqueror",
+    "subTypes": [
+      "Conqueror"
+    ],
+    "cost": 5,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "4",
+    "defense": "3",
+    "ruleText": "Deadly.\nFallen: Put two 1/1 Skeleton tokens onto your board.",
+    "flavorText": "They built their city on his lake. The lake still answers.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "47a3a512-a678-407c-bd38-804287f45dae",
+    "name": "Legendary Conqueror, Beast",
+    "faction": "gaian",
+    "type": "Creature",
+    "typeLine": "Creature — Conqueror",
+    "subType": "Conqueror",
+    "subTypes": [
+      "Conqueror"
+    ],
+    "cost": 5,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "4",
+    "ruleText": "Overrun, sanctuary.",
+    "flavorText": "The stone cities sleep under the green. The green is not asleep.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "82350690-c475-4d06-92b0-7fb93e82b385",
+    "name": "Legendary Conqueror, Blue",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature — Conqueror",
+    "subType": "Conqueror",
+    "subTypes": [
+      "Conqueror"
+    ],
+    "cost": 5,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "4",
+    "ruleText": "Ranged.\nArrival: Put two 1/1 Corsair tokens onto your board.",
+    "flavorText": "No flag flies over her deck but her own, and every port has paid for it.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "ab3fe4b8-0695-46fb-af4c-aa87f026ff8d",
+    "name": "Legendary Conqueror, White",
+    "faction": "empire",
+    "type": "Creature",
+    "typeLine": "Creature — Conqueror",
+    "subType": "Conqueror",
+    "subTypes": [
+      "Conqueror"
+    ],
+    "cost": 5,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "4",
+    "ruleText": "Focussed strike.\nArrival: Put two 1/1 Soldier tokens onto your board.",
+    "flavorText": "Where her warrant is nailed, the town is already quiet.",
+    "artist": "",
+    "artworkLicensor": ""
+  }
+]

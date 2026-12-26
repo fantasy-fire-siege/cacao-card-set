@@ -1,0 +1,20 @@
+{
+  "name": "cacao-card-set",
+  "version": "0.1.0",
+  "description": "Cacao — the Americas: the nations of the plains, the Mexica death court, the Maya forest cities, the Brethren of the Coast and the law of the West. A Fantasy Fire Siege card set.",
+  "type": "module",
+  "license": "CC-BY-SA-4.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "card-pipeline check --game game.ts --set",
+    "render": "card-pipeline render --game game.ts",
+    "design": "card-pipeline design --game game.ts",
+    "press": "card-pipeline press --game game.ts"
+  },
+  "dependencies": {
+    "card-pipeline": "github:addiinnocent/card-pipeline",
+    "ffs-rules": "github:fantasy-fire-siege/ffs-rules"
+  }
+}
