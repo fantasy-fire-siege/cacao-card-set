@@ -163,3 +163,19 @@ re-prices from play: the Feathered Serpent (5 mana, flying and tide)
 and the Warrant Reads True (3). The landing record and the bridges'
 art brief are
 [`manifest_wave10.md`](manifest_wave10.md).
+
+## Wave eleven — the treasury and the wards
+
+The money and the lasting wards: three Neutral relics (the Atlatl,
+the set's first equipment; the Burning Glass, the wall-ground-down
+sun; the Sunken Hoard, the lake court's sunk cacao — the wave's one
+rare and its fast mana), three enchantments so every faction now
+holds one ward (the plains' war paint, the Brethren's commission,
+the death court's long descent), and the set's first four LEGENDARY
+EFFECTS, one per shape: the Smuggler's Tide (income), the Court
+Rises (blessing), the Green Swallows the Road (the game's first
+silt), and the Case Is Adjourned (the flicker — a legendary trigger,
+so the card is a plain Spell). Five tribal cities — the bonus
+defending the way the tribe fights — are briefed and waiting for
+their artwork batch. The landing record and the art brief are
+[`manifest_wave11.md`](manifest_wave11.md).

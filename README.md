@@ -177,6 +177,19 @@ the Warrant Reads True (3 mana). The landing record and the bridges'
 art brief are
 [`docs/manifest_wave10.md`](docs/manifest_wave10.md).
 
+## Wave eleven — the treasury and the wards
+
+Ten cards (batch nine), one rare — the thin types fill out: the set's
+first EQUIPMENT (The Atlatl) and first `Use:` relics (The Burning
+Glass, The Sunken Hoard — the fast mana and the wave's one rare), an
+enchantment for every faction (War Paint of the Plains, The Letter of
+Marque, The Long Descent), and its first LEGENDARY EFFECTS, one per
+shape — the income (The Smuggler's Tide), the blessing (The Court
+Rises), the silt (The Green Swallows the Road) and the flicker (The
+Case Is Adjourned — a legendary trigger, typed a plain Spell). The
+landing record and the art brief are
+[`docs/manifest_wave11.md`](docs/manifest_wave11.md).
+
 ## What a set is
 
 | Path | What it holds |
