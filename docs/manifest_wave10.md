@@ -15,7 +15,7 @@ stopped being a discount).
 |---|---|---|---|---|---|
 | `b4262270-f2e0-4c80-b1f5-3868ff610aff` | The Drowned Press-Gang | Dark Legion · Creature — Ancestor Privateer | 3 · 2/2 | uncommon | `Arrival: Put a 1/1 Ancestor token onto your board.` |
 | `acd6ae32-3229-4359-9e17-e14d96c92537` | Scout of the Two Banners | Empire · Creature — Marshal Raider | 2 · 1/2 | common | `Charge.` |
-| `428ba50a-2833-4d9f-9b6d-5946660ca9e5` | The Green Over the Sunken Court | Gaian · Creature — Greenwalker Ancestor | 2 · 1/2 | common | `Tide.` |
+| `428ba50a-2833-4d9f-9b6d-5946660ca9e5` | The Green Over the Sunken Court | Gaian · Creature — Greenwalker Ancestor | 2 · 1/2 | common | `Tide, standoff.` |
 | `9a0660b2-41bc-4e60-b89d-3ea4730a2b21` | The Shore Salvagers | House of Nobles · Creature — Privateer Raider | 3 · 2/2 | uncommon | `Plunder.` |
 
 The bridges write themselves out of the set's background: the

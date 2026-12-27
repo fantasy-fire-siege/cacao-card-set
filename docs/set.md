@@ -121,13 +121,14 @@ Enchantment. The landing record is
 ## Wave seven — the gods by their claims
 
 Ten cards: the three god-claims of "the set's rules" become cards —
-the Feathered Serpent (Gaian, 6, 4/4, flying), the Smoking Mirror (a
-Neutral relic, 3, a sacrifice of two) and the Lord of One Dark House
+the Feathered Serpent (Gaian, 5, 4/4, flying and tide), the Smoking
+Mirror (a Dark Legion spell, 3, draw one and freeze — the mirror
+speaks in the court's colours now) and the Lord of One Dark House
 (Dark Legion, 6, 4/4, indestructible) — the set never points and
 says. Beside them: the five tribal peaces (the pure peace costs 3 as
-a rule; the hole is the discount) and two heavies (the Prize Galleon,
-plunder; the Posse's Ring, bodyguard). The art brief is
-[`manifest_wave7.md`](manifest_wave7.md).
+a rule; the hole is character, not a discount) and two heavies (the
+Prize Galleon, plunder; the Posse's Ring, bodyguard). The art brief
+is [`manifest_wave7.md`](manifest_wave7.md).
 
 ## Wave eight — the defender's answers
 
@@ -137,7 +138,8 @@ defence is paper: eleven answers — freeze twice (the hold and the
 twice (the roll and the struck name), the edict, the blast, the wipe,
 ward and wall — and the tithe that eats what the chiefs have raised.
 One rare: the wipe. The landing record and the art brief are
-[`manifest_wave8.md`](manifest_wave8.md). (Re-price: the five tribal
+[`manifest_wave8.md`](manifest_wave8.md). (Re-designed: the Road Is
+Cleared is now the injunction enchantment — see 1.15.) (Re-price: the five tribal
 peaces cost 3 as of 1.11 — the hole is character, not a discount.)
 
 ## Wave nine — tribal magic

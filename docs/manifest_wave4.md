@@ -35,7 +35,7 @@ for its own and comes back.
 | `aa567829-f90e-4b1c-81e5-b86473d7e30e` | River-Horn Serpent | Red Banner · Creature — Raider Beast | 4 · 3/3 | uncommon | `Tide.` |
 | `86abd593-fb47-42b9-b1b5-dd71dd5b7140` | Night-Road Xolo | Dark Legion · Creature — Ancestor Beast | 3 · 2/2 | uncommon | `Infiltrate.` |
 | `a27c77f7-1d28-44d8-a627-6f1ca78e5bfe` | Dusk-Wing Bat Spirit | Gaian · Creature — Greenwalker Spirit | 2 · 2/2 | uncommon | `Flying, fatigue.` |
-| `dd856385-dd40-470d-9ac8-91660b04619c` | The Oracle Macaw | House of Nobles · Creature — Privateer Beast | 3 · 1/3 | uncommon | `Use: Draw one random card from your faction's pool.` |
+| `dd856385-dd40-470d-9ac8-91660b04619c` | The Oracle Macaw | House of Nobles · Creature — Privateer Beast | 3 · 1/3 | rare | `Use: Draw one random card from your faction's pool.` |
 | `d5cb3ea9-4325-44e3-9f01-4538618c0475` | Tallgrass Gopher Scout | Red Banner · Creature — Raider Beast | 1 · 1/1 | common | `Infiltrate.` |
 | `578676ad-1650-4f63-847d-2a221dfbaa12` | Marigold Ember-Mouse | Dark Legion · Creature — Ancestor Beast | 1 · 1/1 | common | `Mourn.` |
 | `59eb7ae2-aa73-4bda-92e5-9d1b1d257495` | Orchid Tree-Frog | Gaian · Creature — Greenwalker Beast | 1 · 1/1 | common | `Swarm.` |

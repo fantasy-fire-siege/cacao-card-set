@@ -11,11 +11,12 @@ the factions were missing. Three rares: the claims themselves.
 | guid | Card | Faction · type | Cost · body | Rules text |
 |---|---|---|---|---|
 | `959253ac-936b-4efa-b886-0b8d10f8a8d6` | The Feathered Serpent | Gaian · Creature — Greenwalker Spirit | 6 · 4/4 | `Flying.` |
-| `490a4156-3405-4b51-93a1-c33879e5d36e` | The Smoking Mirror | none · Relic | 3 | `Sacrifice: Draw two random cards from your faction's pool.` |
+| `490a4156-3405-4b51-93a1-c33879e5d36e` | The Smoking Mirror | Dark Legion · Spell | 3 | `Draw one random card from your faction's pool.` · `Freeze target creature.` |
 | `127457c7-f603-4370-bd06-0cda2d01dee7` | The Lord of One Dark House | Dark Legion · Creature — Ancestor | 6 · 4/4 | `Indestructible.` |
 
-The mirror belongs to no court (a relic is Neutral — the only card
-type that may be), and it is a draw, so it is rare.
+The mirror speaks in the death court's colours now — a spell may
+target, a relic cannot, and its speech freezes (1.15). It is a draw,
+so it is rare.
 
 ## The five tribal peaces (the defender's tech)
 

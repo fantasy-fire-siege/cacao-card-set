@@ -53,7 +53,7 @@ two spells — two rares:
 | Cove of the Free Flag | House of Nobles · City | wall 6 | uncommon | `Creatures do not attack the day they arrive.` |
 | Cargo of the Deep | House of Nobles · Spell | 2 | common | `Put a 2/1 Privateer token onto your board.` |
 | The Cacao Road | Empire · City | wall 8 | uncommon | `The first spell you cast each day costs 1 less.` |
-| The Cacao Count | Empire · Spell | 3 | rare | `Draw two random cards from your faction's pool.` |
+| The Cacao Count | Empire · Spell | 3 | rare | `Draw one random card from your faction's pool.` · `Destroy every enemy enchantment on target creature.` |
 
 ## Wave three — every faction a tribe
 
@@ -67,7 +67,7 @@ pacts — the two cross-faction encounters. One rare: the White Buffalo.
 | White Buffalo of the Winter Grass | Red Banner · Raider Beast | 5 · 3/4 | rare | `Sanctuary.` |
 | Spear-Brothers of the Plains | Red Banner · Raider | 3 · 2/3 | uncommon | `Swarm.` |
 | Council of the Talking Grass | Red Banner · City | wall 7 | uncommon | `At most 3 creatures hit your castle each day.` |
-| Mirror-Priestess of Tezcatl | Dark Legion · Ancestor | 3 · 1/3 | uncommon | `Use: Shield target creature.` |
+| Mirror-Priestess of Tezcatl | Dark Legion · Ancestor | 3 · 1/3 | uncommon | `Standoff.` · `Use: Shield target creature.` |
 | Marigold Petal Wraith | Dark Legion · Ancestor Spirit | 2 · 1/2 | common | `Flying.` · `Fallen: Your Ancestors get +1/+0 today.` |
 | Eagle and Jaguar Knights of the Lake Court | Dark Legion · Ancestor | 4 · 3/3 | uncommon | `Dual attack.` |
 | Chinampa Gardens of the Lake City | Dark Legion · City | wall 6 | common | `Your city gives 1 more mana each day.` |
@@ -80,8 +80,7 @@ pacts — the two cross-faction encounters. One rare: the White Buffalo.
 | Market of a Hundred Flags | House of Nobles · City | wall 7 | common | `Your city gives 1 more mana each day.` |
 | Council of the Free Flag | House of Nobles · City | wall 8 | uncommon | `Creatures with attack 2 or less deal no damage to your castle.` |
 | First Trade on the Sandbar | House of Nobles · Privateer | 3 · 2/2 | uncommon | `Pact: Empire.` · `Arrival: Gain 2 mana of the battlefield's faction today.` |
-| The Marshals' Ride | Empire · Spell | 2 | common | `Your Marshals get +2/+0 today.` |
-| The Circuit Judge | Empire · Marshal | 4 · 2/3 | uncommon | `Use: Put a +1/+1 counter on target creature.` |
+| The Circuit Judge | Empire · Marshal | 4 · 2/3 | uncommon | `Standoff.` · `Use: Put a +1/+1 counter on target creature.` |
 | The Wagon Circle at Dusk | Empire · City | wall 10 | common | — |
 | Riders of the Long Circuit | Empire · Marshal | 3 · 2/2 | common | `Charge.` · `Arrival: Your Marshals get +1/+0 today.` |
 | Cacao for the Book | Empire · Marshal | 3 · 2/2 | uncommon | `Pact: Red Banner.` · `Arrival: Draw one random card from your faction's pool.` |
@@ -104,7 +103,7 @@ mythical beasts, five weenies. One rare: the Deathless Champion.
 | River-Horn Serpent | Red Banner · Raider Beast | 4 · 3/3 | uncommon | `Tide.` |
 | Night-Road Xolo | Dark Legion · Ancestor Beast | 3 · 2/2 | uncommon | `Infiltrate.` |
 | Dusk-Wing Bat Spirit | Gaian · Greenwalker Spirit | 2 · 2/2 | uncommon | `Flying, fatigue.` |
-| The Oracle Macaw | House of Nobles · Privateer Beast | 3 · 1/3 | uncommon | `Use: Draw one random card from your faction's pool.` |
+| The Oracle Macaw | House of Nobles · Privateer Beast | 3 · 1/3 | rare | `Use: Draw one random card from your faction's pool.` |
 | Tallgrass Gopher Scout | Red Banner · Raider Beast | 1 · 1/1 | common | `Infiltrate.` |
 | Marigold Ember-Mouse | Dark Legion · Ancestor Beast | 1 · 1/1 | common | `Mourn.` |
 | Orchid Tree-Frog | Gaian · Greenwalker Beast | 1 · 1/1 | common | `Swarm.` |
@@ -130,7 +129,7 @@ Twelve cards (batch five) — the trick-slot wave, and the wave that
 completes the set's card types: its first RELIC (Staff Games on the
 Sandbar, the Neutral prize) and its first ENCHANTMENT (Ribbon-Dance
 of the Two Courts). Six spells, five creatures — and one RARE since
-1.12: the Tallgrass Gallop (5 mana, the whole host's extra hit — the
+1.13: the Tallgrass Gallop (5 mana, the whole host's extra hit — the
 Hourglass Vault's price). The landing record is
 [`docs/manifest_wave6.md`](docs/manifest_wave6.md).
 
@@ -139,9 +138,10 @@ Hourglass Vault's price). The landing record is
 Ten cards: the set's mythic capstone — the three claims of
 [`docs/set.md`](docs/set.md) become cards (The Feathered Serpent, The
 Smoking Mirror, The Lord of One Dark House — all rare), beside the
-five tribal peaces (the defender's tech — the hole is the discount)
-and two heavies (The Prize Galleon, The Posse's Ring). The art brief
-is [`docs/manifest_wave7.md`](docs/manifest_wave7.md).
+five tribal peaces (the defender's tech — the hole is character, not
+a discount) and two heavies (The Prize Galleon, The Posse's Ring).
+The art brief is
+[`docs/manifest_wave7.md`](docs/manifest_wave7.md).
 
 ## Wave eight — the defender's answers
 
@@ -151,7 +151,10 @@ ward, wall — one form per card, priced by the scale) and the set's
 answer to the chiefs (the Marigold Tithe destroys what a +1/+1
 counter has raised). One rare: the wipe (The Road Is Cleared). The
 landing record and the art brief are
-[`docs/manifest_wave8.md`](docs/manifest_wave8.md).
+[`docs/manifest_wave8.md`](docs/manifest_wave8.md). (Re-price and
+re-design: the Road Is Cleared is now the set's second ENCHANTMENT —
+the injunction, 2 mana, `Enchanted creature cannot attack.` — see
+1.15.)
 
 ## Wave nine — tribal magic
 

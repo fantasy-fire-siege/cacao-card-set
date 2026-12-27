@@ -21,7 +21,7 @@ every card answers.
 | `6e9df21f-6fd8-4524-8e45-51c76196ce14` | The Chain Is Up | House of Nobles · Spell | 2 | common | `Your castle takes 2 less damage today.` |
 | `3970e283-36e8-4b0a-bd07-83ffb0be97e4` | The First Arrest | Empire · Spell | 3 | uncommon | `The attacker's weakest creature dies.` |
 | `e4ed574f-43f0-4985-a56e-28d13702b947` | Struck From the Ledger | Empire · Spell | 2 | common | `Destroy target creature with attack 2 or less.` |
-| `902fdf49-994d-4595-a1e7-f7d01506f498` | The Road Is Cleared | Empire · Spell | 4 | rare | `Destroy all creatures.` |
+| `902fdf49-994d-4595-a1e7-f7d01506f498` | The Road Is Cleared | Empire · Enchantment | 2 | rare | `Enchanted creature cannot attack.` (was the wipe — changed entirely, 1.13) |
 
 ## Landing
 
