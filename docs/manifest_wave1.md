@@ -1,9 +1,11 @@
 # Cacao — wave one: the manifest (the five Conquerors)
 
 Five cards (the first batch): one per faction, all rare creatures at
-cost 5, no pact (the Power Creep conquerors' pact was the price that
-let them sit ABOVE the 5-drop band — these sit IN it: 4/1, 4/3, 3/4,
-3/4, 3/4). The set stands alone: no card asks for a second colour.
+cost 5, no pact. The Power Creep conquerors' pact was the price that
+let them sit ABOVE the 5-drop band — these sit IN it: 3/4 bodies, and
+Falling Eagle, Shadow pays FATIGUE for its 4/4 (the one price left that
+bends the band, card-design.md rule 7). The set stands alone: no card
+asks for a second colour.
 
 The whole brief for the image model is the ONE block below — written
 for a fresh session that knows nothing about the set. Paste it whole;
@@ -36,10 +38,11 @@ Rules for every image:
 
 --- 1 · guid 5697fccd-dabd-417f-8777-f0ba0dfd2863 ---
 Card: War Drum, Red. Creature — Conqueror, faction Red
-Banner (the nations of the plains). Cost 5, attack 4, defence 1, rare.
-Rules text: "Dual attack." (on the day it arrives, it deals double
-damage to the enemy castle).
-Flavour: "He does not count his warriors. The drums do it for him."
+Banner (the nations of the plains). Cost 5, attack 3, defence 4, rare.
+Rules text: "Swarm, infiltrate." (gains +1 attack for each other
+creature in the host; moats, palisades, passes and thorns do not stop
+it).
+Flavour: "She does not count her warriors. The drums do it for her."
 Palette: buckskin, copper, turquoise, war paint, feathered banners,
 prairie dust and dusk fires.
 Scene: a plains war leader lands before a shield line at dusk —
@@ -50,10 +53,10 @@ Save as 5697fccd-dabd-417f-8777-f0ba0dfd2863.webp
 --- 2 · guid 149e8543-5e9b-48fe-91d9-30dd7924900b ---
 Card: Falling Eagle, Shadow. Creature — Conqueror, faction Dark
 Legion (the Mexica death court on its lake). Cost 5, attack 4, defence
-3, rare.
-Rules text: "Deadly. Fallen: Put two 1/1 Skeleton tokens onto your
-board." (when a spell kills it, it strikes the castle; when it dies,
-two skeletons rise).
+4, rare.
+Rules text: "Fatigue, afterlife." (it does not attack the day it
+arrives — the price that pays for the body; the first time it dies
+each week, it returns to the board at dawn).
 Flavour: "They built their city on his lake. The lake still answers."
 Palette: obsidian black, jade green, bone white, marigold light on
 volcanic stone.
@@ -66,8 +69,8 @@ Save as 149e8543-5e9b-48fe-91d9-30dd7924900b.webp
 --- 3 · guid 47a3a512-a678-407c-bd38-804287f45dae ---
 Card: Jade Collar, Beast. Creature — Conqueror, faction Gaian
 (the Maya forest cities). Cost 5, attack 3, defence 4, rare.
-Rules text: "Overrun, sanctuary." (its attack cannot be reduced; enemy
-spells cannot target it the day after it arrives).
+Rules text: "Tide." (at each dawn it gains +1/+0 — the forest grows as
+the week turns).
 Flavour: "The stone cities sleep under the green. The green is not
 asleep."
 Palette: limestone grey under jungle green, mist, mossy causeways,
@@ -81,24 +84,22 @@ Save as 47a3a512-a678-407c-bd38-804287f45dae.webp
 Card: No Flag, Blue. Creature — Conqueror, faction House
 of Nobles (the Brethren of the Coast — the pirates). Cost 5, attack 3,
 defence 4, rare.
-Rules text: "Ranged. Arrival: Put two 1/1 Corsair tokens onto your
-board." (spells that target it cost 1 more; two corsairs join the
-board the day it arrives).
-Flavour: "No flag flies over her deck but her own, and every port has
+Rules text: "Plunder." (each dusk its hit lands, it gains +1/+0 for
+good — richer with every raid).
+Flavour: "No flag flies over his deck but his own, and every port has
 paid for it."
 Palette: weathered oak, salt-stained canvas, teal water, pearl sky,
 cannon smoke.
-Scene: a privateer on the quarterdeck of a brigantine under her
-own black flag, two crew at the rail behind her, teal sea and cannon
+Scene: a privateer on the quarterdeck of a brigantine under his
+own black flag, two crew at the rail behind him, teal sea and cannon
 smoke at first light.
 Save as 82350690-c475-4d06-92b0-7fb93e82b385.webp
 
 --- 5 · guid ab3fe4b8-0695-46fb-af4c-aa87f026ff8d ---
 Card: Shooting Star, White. Creature — Conqueror, faction Empire
 (the law of the West). Cost 5, attack 3, defence 4, rare.
-Rules text: "Focussed strike. Arrival: Put two 1/1 Soldier tokens onto
-your board." (its damage to the castle cannot be prevented; two
-soldiers join the board the day it arrives).
+Rules text: "Bodyguard." (while it stands, enemy spells can only
+target creatures with bodyguard — the host walks behind the law).
 Flavour: "Where her warrant is nailed, the town is already quiet."
 Palette: dusty ivory, brass, a badge-star's silver, noon heat on a
 dirt street.
@@ -113,4 +114,4 @@ Save as ab3fe4b8-0695-46fb-af4c-aa87f026ff8d.webp
 `art/<guid>.webp` (800 × 600 WEBP, opaque — convert if it arrived as
 PNG/JPEG), an original copy to `originals/<guid>.png` when one exists,
 credits into `cards.json` (`artist`, `artworkLicensor`), then
-`npm run render` and commit — CI fails on a stale print.
+`npm run render -- --all` and commit — CI fails on a stale print.

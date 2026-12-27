@@ -13,11 +13,11 @@ pact, one per faction, cost 5, all rare:
 
 | Card | Faction · who they are here | Body | Rules text |
 |---|---|---|---|
-| War Drum, Red | Red Banner · the nations' war leader | 4/1 | `Dual attack.` |
-| Falling Eagle, Shadow | Dark Legion · the death court's last emperor | 4/3 | `Deadly.` · `Fallen: Put two 1/1 Skeleton tokens onto your board.` |
-| Jade Collar, Beast | Gaian · the jaguar of the forest cities | 3/4 | `Overrun, sanctuary.` |
-| No Flag, Blue | House of Nobles · the privateer | 3/4 | `Ranged.` · `Arrival: Put two 1/1 Corsair tokens onto your board.` |
-| Shooting Star, White | Empire · the law of the West | 3/4 | `Focussed strike.` · `Arrival: Put two 1/1 Soldier tokens onto your board.` |
+| War Drum, Red | Red Banner · the nations' war leader | 3/4 | `Swarm, infiltrate.` |
+| Falling Eagle, Shadow | Dark Legion · the death court's last emperor | 4/4 | `Fatigue, afterlife.` |
+| Jade Collar, Beast | Gaian · the jaguar of the forest cities | 3/4 | `Tide.` |
+| No Flag, Blue | House of Nobles · the privateer | 3/4 | `Plunder.` |
+| Shooting Star, White | Empire · the law of the West | 3/4 | `Bodyguard.` |
 
 The set's background: [`docs/set.md`](docs/set.md). The artwork briefs
 (the image prompts per card): [`docs/manifest_wave1.md`](docs/manifest_wave1.md).

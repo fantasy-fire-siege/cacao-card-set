@@ -38,12 +38,15 @@ arrived, and the century after it.
 
 Power Creep's five heroes come back as single-colour versions of
 themselves — the pact is gone, so each sits inside the 5-drop band
-(card-design.md rule 7) instead of above it. The colours already know
-their factions; Cacao gives each its dress:
+(card-design.md rule 7); Falling Eagle, Shadow pays fatigue, the one
+price left that bends the band, for its 4/4. The kits share nothing
+with the originals — one printed-only keyword each (card-script.md
+0.65's monsters), and War Drum, Red the raider's pair. The colours
+already know their factions; Cacao gives each its dress:
 
 | Hero | Faction | The dress here |
 |---|---|---|
-| War Drum, Red | Red Banner | the nations' war leader — the storm that lands twice on its first day |
+| War Drum, Red | Red Banner | the nations' war leader — the raid that slips the walls and grows with the band |
 | Falling Eagle, Shadow | Dark Legion | the death court's last emperor — the city built on his lake still answers |
 | Jade Collar, Beast | Gaian | the jaguar of the forest cities — the green is not asleep |
 | No Flag, Blue | House of Nobles | the privateer — no flag but his own, and a crew at his back |
