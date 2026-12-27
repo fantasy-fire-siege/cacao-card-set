@@ -223,8 +223,11 @@ stay scarce, and every artwork is credited (`artist` and
 
 Add this repository to the game's `sets.json` and run `pnpm
 vendor:sets` — the set appears in the setup wizard and the practice
-room, its images served from its own folder. Its cards also drip onto
-the release feed, one a day:
+room, its images served from its own folder. The game reads sets at
+boot: after vendoring, start or restart the server (`pnpm dev` does
+both) and the cards are in `/pool` — the browser over the whole
+ingested catalogue, the first place a landed batch shows. Its cards
+also drip onto the release feed, one a day:
 [`https://nomadcamp.org/rss?set=cacao`](https://nomadcamp.org/rss?set=cacao).
 
 ## Licence
