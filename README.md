@@ -186,8 +186,13 @@ enchantment for every faction (War Paint of the Plains, The Letter of
 Marque, The Long Descent), and its first LEGENDARY EFFECTS, one per
 shape — the income (The Smuggler's Tide), the blessing (The Court
 Rises), the silt (The Green Swallows the Road) and the flicker (The
-Case Is Adjourned — a legendary trigger, typed a plain Spell). The
-landing record and the art brief are
+Case Is Adjourned — a legendary trigger, typed a plain Spell). Batch
+ten landed the wave's five tribal cities — the bonus defending the
+way the tribe fights, one per faction (the Hedge That Wakes, the
+Gate Ledger, the Signal Fires, the Quiet Anchorage, the Sunken
+Court) — and the artwork the waves of five and ten had waited for:
+every card of the set carries its art now, 124 cards. The landing
+record and the art brief are
 [`docs/manifest_wave11.md`](docs/manifest_wave11.md).
 
 ## What a set is

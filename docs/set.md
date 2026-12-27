@@ -175,7 +175,9 @@ the death court's long descent), and the set's first four LEGENDARY
 EFFECTS, one per shape: the Smuggler's Tide (income), the Court
 Rises (blessing), the Green Swallows the Road (the game's first
 silt), and the Case Is Adjourned (the flicker — a legendary trigger,
-so the card is a plain Spell). Five tribal cities — the bonus
-defending the way the tribe fights — are briefed and waiting for
-their artwork batch. The landing record and the art brief are
-[`manifest_wave11.md`](manifest_wave11.md).
+so the card is a plain Spell). Batch ten landed the wave's five
+tribal cities — the bonus defending the way the tribe fights, one
+per faction — and the artwork the waves of five and ten had waited
+for: the chiefs, the band bodies and the bridges. Every card of the
+set carries its artwork now. The landing record and the art brief
+are [`manifest_wave11.md`](manifest_wave11.md).

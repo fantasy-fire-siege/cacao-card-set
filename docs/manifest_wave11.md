@@ -41,12 +41,25 @@ LEGENDARY TRIGGER (siege.ts — `SiegeCounterspell.trigger:
 sub-type, the same way no trap is a Legendary Effect
 (card-script.md 0.90).
 
-## Pending — the five tribal cities (batch ten)
+## Batch ten — the cities landed, the set's art complete
 
-Proposed with the wave, data not yet landed; the guids are reserved
-and the briefs stand. One city per faction, the bonus defending the
-way the tribe fights — a city's line belongs to its DEFENDER
-(siege.md 14), so there is no host line on a city.
+Batch ten (16 images, all guids unchanged) landed 2026-12-27: the five
+tribal cities' ENTRIES with their artwork — one city per faction, the
+bonus defending the way the tribe fights (a city's line belongs to its
+DEFENDER, siege.md 14, so there is no host line on a city) — and the
+artwork for the eleven cards that had waited artless since their
+waves: the five chiefs and two band bodies of wave five and the four
+bridges of wave ten. 124 cards, `npm run check` all ok, zero warnings;
+the sixteen prints re-rendered. Set 0.12.1.
+
+The generator needed rework rounds (QA notes in the batch manifest):
+period slips read and re-rolled — fur mantles and European faces, a
+bearded king, a pagoda on the causeway, a madonna where the moss-keeper
+stands (the final take is an Olmec-style carved stone head overgrown
+with moss — the stone itself keeps the watches), grass fire read as
+wildfire, ships that would not furl (six rolls; the anchor keeps
+bare-masted sloops under plain black pennants, knowingly). All guids
+unchanged throughout.
 
 | guid | Card | Faction · wall | Rarity | Bonus |
 |---|---|---|---|---|
@@ -56,8 +69,10 @@ way the tribe fights — a city's line belongs to its DEFENDER
 | `821b8326-cb15-425a-9537-2d92a6ba7233` | The Quiet Anchorage | House of Nobles · 7 | uncommon | `Your castle takes no damage on Wednesday.` |
 | `0e03343b-f4ac-48d3-b4cb-1b11050e3f34` | The Sunken Court | Dark Legion · 8 | uncommon | `Your city gives 1 less mana each day.` |
 
-Their art briefs went out with the wave's paste block (entries 11–15
-of batch ten's manifest, when that batch is generated).
+`no two of a faction alike` holds (Gaian rebuild/warded/thorns, Dark
+Legion income/tax, Empire discount/none/tax, Red Banner pass/sharpen,
+House of Nobles moat/income/palisade/calm); every wall of 8 or less
+carries its line. With art on every card, the set is complete at 124.
 
 ## The brief — batch nine, as sent
 
