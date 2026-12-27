@@ -37,7 +37,7 @@ Rules for every image:
   over stone, marigold light). The scene is the whole picture.
 
 --- 1 · guid 5697fccd-dabd-417f-8777-f0ba0dfd2863 ---
-Card: No Flag, Red. Creature — Conqueror, faction Red
+Card: War Drum, Tiponi. Creature — Conqueror, faction Red
 Banner (the nations of the plains). Cost 3, attack 2, defence 3, rare.
 Rules text: "Swarm, infiltrate." (gains +1 attack for each other
 creature in the host; moats, palisades, passes and thorns do not stop
@@ -81,7 +81,7 @@ the smoke of one torch.
 Save as 47a3a512-a678-407c-bd38-804287f45dae.webp
 
 --- 4 · guid 82350690-c475-4d06-92b0-7fb93e82b385 ---
-Card: War Drum, Blue. Creature — Conqueror, faction House
+Card: No Flag, Red. Creature — Conqueror, faction House
 of Nobles (the Brethren of the Coast — the pirates). Cost 4, attack 3,
 defence 3, rare.
 Rules text: "Plunder." (each dusk its hit lands, it gains +1/+0 for

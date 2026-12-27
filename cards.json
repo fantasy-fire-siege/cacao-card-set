@@ -1,7 +1,7 @@
 [
   {
     "guid": "5697fccd-dabd-417f-8777-f0ba0dfd2863",
-    "name": "No Flag, Red",
+    "name": "War Drum, Tiponi",
     "faction": "redBanner",
     "type": "Creature",
     "typeLine": "Creature — Conqueror",
@@ -61,7 +61,7 @@
   },
   {
     "guid": "82350690-c475-4d06-92b0-7fb93e82b385",
-    "name": "War Drum, Blue",
+    "name": "No Flag, Red",
     "faction": "houseOfNobles",
     "type": "Creature",
     "typeLine": "Creature — Conqueror",

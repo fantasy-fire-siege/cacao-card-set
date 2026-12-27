@@ -47,8 +47,8 @@ each its dress:
 
 | Hero | Faction | The dress here |
 |---|---|---|
-| No Flag, Red | Red Banner | the nations' war leader — the raid that slips the walls and grows with the band |
+| War Drum, Tiponi | Red Banner | the nations' war leader — the raid that slips the walls and grows with the band |
 | Falling Eagle, Shadow | Dark Legion | the death court's last emperor — the city built on his lake still answers |
 | Jade Collar, Beast | Gaian | the jaguar of the forest cities — the green is not asleep |
-| War Drum, Blue | House of Nobles | the privateer — no flag but his own, and a crew at his back |
+| No Flag, Red | House of Nobles | the privateer — no flag but his own, and a crew at his back |
 | Shooting Star, White | Empire | the law of the West — where her warrant is nailed, the town is already quiet |
