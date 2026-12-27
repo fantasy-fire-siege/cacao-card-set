@@ -15,7 +15,7 @@
     "attack": "4",
     "defense": "1",
     "ruleText": "Dual attack.",
-    "flavorText": "He does not count his warriors. The drums do it for him.",
+    "flavorText": "She does not count her warriors. The drums do it for her.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -75,7 +75,7 @@
     "attack": "3",
     "defense": "4",
     "ruleText": "Ranged.\nArrival: Put two 1/1 Corsair tokens onto your board.",
-    "flavorText": "No flag flies over her deck but her own, and every port has paid for it.",
+    "flavorText": "No flag flies over his deck but his own, and every port has paid for it.",
     "artist": "",
     "artworkLicensor": ""
   },

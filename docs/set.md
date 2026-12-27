@@ -46,5 +46,5 @@ their factions; Cacao gives each its dress:
 | War Drum, Red | Red Banner | the nations' war leader — the storm that lands twice on its first day |
 | Falling Eagle, Shadow | Dark Legion | the death court's last emperor — the city built on his lake still answers |
 | Jade Collar, Beast | Gaian | the jaguar of the forest cities — the green is not asleep |
-| No Flag, Blue | House of Nobles | the privateer — no flag but her own, and a crew at her back |
+| No Flag, Blue | House of Nobles | the privateer — no flag but his own, and a crew at his back |
 | Shooting Star, White | Empire | the law of the West — where her warrant is nailed, the town is already quiet |

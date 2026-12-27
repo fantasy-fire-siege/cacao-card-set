@@ -88,7 +88,7 @@ Flavour: "No flag flies over her deck but her own, and every port has
 paid for it."
 Palette: weathered oak, salt-stained canvas, teal water, pearl sky,
 cannon smoke.
-Scene: a woman privateer on the quarterdeck of a brigantine under her
+Scene: a privateer on the quarterdeck of a brigantine under her
 own black flag, two crew at the rail behind her, teal sea and cannon
 smoke at first light.
 Save as 82350690-c475-4d06-92b0-7fb93e82b385.webp
