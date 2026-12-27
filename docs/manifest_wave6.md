@@ -10,7 +10,7 @@ Evolution's +1/+1). No rare: tricks are the wave.
 
 | guid | Card | Faction · type | Cost · body | Rarity | Rules text |
 |---|---|---|---|---|---|
-| `33ea4c23-6bc8-4a78-bba4-a47f7b3356ec` | The Tallgrass Gallop | Red Banner · Spell | 2 | uncommon | `Your host hits the castle now.` |
+| `33ea4c23-6bc8-4a78-bba4-a47f7b3356ec` | The Tallgrass Gallop | Red Banner · Spell | 5 | rare | `Your host hits the castle now.` |
 | `2f9424cd-b5e0-451b-a2d9-be61c171aac2` | Twin-Rattle Dancer | Red Banner · Creature — Raider | 2 · 1/2 | common | `Charge.` |
 | `75587995-ba24-4baa-b585-50a2d283847d` | Petal-Trail Form | Dark Legion · Spell | 2 | uncommon | `Target creature gets +1/+2 today.` · `It gains flying today.` |
 | `0db834fe-3d7b-4219-b605-3b8ca20117a1` | Eagle Dancer Descending | Dark Legion · Creature — Ancestor | 2 · 2/1 | common | `Flying, charge.` |

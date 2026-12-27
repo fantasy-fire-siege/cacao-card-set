@@ -137,4 +137,27 @@ defence is paper: eleven answers — freeze twice (the hold and the
 twice (the roll and the struck name), the edict, the blast, the wipe,
 ward and wall — and the tithe that eats what the chiefs have raised.
 One rare: the wipe. The landing record and the art brief are
-[`manifest_wave8.md`](manifest_wave8.md).
+[`manifest_wave8.md`](manifest_wave8.md). (Re-price: the five tribal
+peaces cost 3 as of 1.11 — the hole is character, not a discount.)
+
+## Wave nine — tribal magic
+
+Twelve spells (batch eight): the elemental schools — fire, death,
+green, water and wind, law-light — and two omens (the Comet Sign as
+the Empire's, the Rainbow Serpent's Blessing as the Gaian's — a spell
+may not be Neutral, so each omen belongs to the court that reads it).
+Two rares: the Smoke Mirror's speech and the Comet. The landing record
+is [`manifest_wave9.md`](manifest_wave9.md).
+
+## Wave ten — the bridges
+
+Four bridge creatures carrying two tribes across a faction line —
+the drowned Brethren in the lake court's colours (Ancestor ×
+Privateer), the scout holding both reins of one land's two halves
+(Marshal × Raider), the moss keeping the sunken court's watches
+(Greenwalker × Ancestor), and the shore raiders (Privateer × Raider)
+— so a tribal hand draws on more than one faction's support. Two
+re-prices from play: the Feathered Serpent (5 mana, flying and tide)
+and the Warrant Reads True (3). The landing record and the bridges'
+art brief are
+[`manifest_wave10.md`](manifest_wave10.md).

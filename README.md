@@ -126,11 +126,12 @@ The two keywords are the game's new evergreens (card-script.md 0.94).
 
 ## Wave six — fighters in motion
 
-Twelve cards (batch five), all at cost 2 — the trick-slot wave, and
-the wave that completes the set's card types: its first RELIC (Staff
-Games on the Sandbar, the Neutral prize) and its first ENCHANTMENT
-(Ribbon-Dance of the Two Courts). Six spells, five creatures, no
-rare. The landing record is
+Twelve cards (batch five) — the trick-slot wave, and the wave that
+completes the set's card types: its first RELIC (Staff Games on the
+Sandbar, the Neutral prize) and its first ENCHANTMENT (Ribbon-Dance
+of the Two Courts). Six spells, five creatures — and one RARE since
+1.12: the Tallgrass Gallop (5 mana, the whole host's extra hit — the
+Hourglass Vault's price). The landing record is
 [`docs/manifest_wave6.md`](docs/manifest_wave6.md).
 
 ## Wave seven — the gods by their claims
@@ -151,6 +152,27 @@ answer to the chiefs (the Marigold Tithe destroys what a +1/+1
 counter has raised). One rare: the wipe (The Road Is Cleared). The
 landing record and the art brief are
 [`docs/manifest_wave8.md`](docs/manifest_wave8.md).
+
+## Wave nine — tribal magic
+
+Twelve spells (batch eight): the elemental schools of the five tribes
+— fire, death, green, water and wind, law-light — and two omens (the
+Comet Sign reads as Empire, the Rainbow Serpent's Blessing as Gaian:
+a spell may not be Neutral). Two rares: the Smoke Mirror's speech and
+the Comet. The landing record is
+[`docs/manifest_wave9.md`](docs/manifest_wave9.md).
+
+## Wave ten — the bridges
+
+Four bridge creatures that carry two tribes across a faction line
+(the Drowned Press-Gang: Ancestor × Privateer; Scout of the Two
+Banners: Marshal × Raider; the Green Over the Sunken Court:
+Greenwalker × Ancestor; the Shore Salvagers: Privateer × Raider) —
+a tribal hand draws on more than one faction's support — and two
+re-prices: the Feathered Serpent (5 mana, 4/4, flying and tide) and
+the Warrant Reads True (3 mana). The landing record and the bridges'
+art brief are
+[`docs/manifest_wave10.md`](docs/manifest_wave10.md).
 
 ## What a set is
 

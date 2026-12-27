@@ -19,16 +19,17 @@ type that may be), and it is a draw, so it is rare.
 
 ## The five tribal peaces (the defender's tech)
 
-A peace with a tribal hole — the pure peace costs 3 as a rule; the
-hole is the discount (the tribe walks where strangers cannot):
+A peace with a tribal hole — the tribe walks where strangers cannot.
+All five cost 3, the pure peace's price: the hole is character, not a
+discount.
 
 | guid | Card | Faction | Cost | Rules text |
 |---|---|---|---|---|
-| `03344170-a864-421e-8d04-52adb4bdbeb3` | The Tall Grass Roads | Red Banner | 2 | `Non-Raider creatures deal no damage to your castle today.` |
-| `2ebd748c-252f-4789-9ab0-5b651b1fc53e` | The Flower War | Dark Legion | 2 | `Non-Ancestor creatures deal no damage to your castle today.` |
-| `c2a6371b-739c-4eda-a8be-d03f0703d74e` | The Causeway Sleeps | Gaian | 2 | `Non-Greenwalker creatures deal no damage to your castle today.` |
-| `a349d315-859d-4181-ade3-532ec42a2af1` | The Harbour Answers No Flags | House of Nobles | 2 | `Non-Privateer creatures deal no damage to your castle today.` |
-| `eed00da1-152f-469e-b177-004cf64976d9` | The Warrant Reads True | Empire | 2 | `Non-Marshal creatures deal no damage to your castle today.` |
+| `03344170-a864-421e-8d04-52adb4bdbeb3` | The Tall Grass Roads | Red Banner | 3 | `Non-Raider creatures deal no damage to your castle today.` |
+| `2ebd748c-252f-4789-9ab0-5b651b1fc53e` | The Flower War | Dark Legion | 3 | `Non-Ancestor creatures deal no damage to your castle today.` |
+| `c2a6371b-739c-4eda-a8be-d03f0703d74e` | The Causeway Sleeps | Gaian | 3 | `Non-Greenwalker creatures deal no damage to your castle today.` |
+| `a349d315-859d-4181-ade3-532ec42a2af1` | The Harbour Answers No Flags | House of Nobles | 3 | `Non-Privateer creatures deal no damage to your castle today.` |
+| `eed00da1-152f-469e-b177-004cf64976d9` | The Warrant Reads True | Empire | 3 | `Non-Marshal creatures deal no damage to your castle today.` |
 
 ## The two heavies
 
