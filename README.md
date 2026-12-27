@@ -173,8 +173,10 @@ Banners: Marshal × Raider; the Green Over the Sunken Court:
 Greenwalker × Ancestor; the Shore Salvagers: Privateer × Raider) —
 a tribal hand draws on more than one faction's support — and two
 re-prices: the Feathered Serpent (5 mana, 4/4, flying and tide) and
-the Warrant Reads True (3 mana). The landing record and the bridges'
-art brief are
+the Warrant Reads True (3 mana). (Re-designed: the Green Over the
+Sunken Court is now the set's first TRAP — see
+[`docs/manifest_wave11.md`](docs/manifest_wave11.md).) The landing
+record and the bridges' art brief are
 [`docs/manifest_wave10.md`](docs/manifest_wave10.md).
 
 ## Wave eleven — the treasury and the wards

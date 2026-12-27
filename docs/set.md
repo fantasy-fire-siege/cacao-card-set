@@ -160,8 +160,11 @@ Privateer), the scout holding both reins of one land's two halves
 (Greenwalker × Ancestor), and the shore raiders (Privateer × Raider)
 — so a tribal hand draws on more than one faction's support. Two
 re-prices from play: the Feathered Serpent (5 mana, flying and tide)
-and the Warrant Reads True (3). The landing record and the bridges'
-art brief are
+and the Warrant Reads True (3). (Re-designed: the Green Over the
+Sunken Court keeps the watches no more — it is now the set's first
+TRAP, the overgrown stone that waits for a cheap raider — see
+[`manifest_wave11.md`](manifest_wave11.md).) The landing record and
+the bridges' art brief are
 [`manifest_wave10.md`](manifest_wave10.md).
 
 ## Wave eleven — the treasury and the wards

@@ -74,6 +74,21 @@ Legion income/tax, Empire discount/none/tax, Red Banner pass/sharpen,
 House of Nobles moat/income/palisade/calm); every wall of 8 or less
 carries its line. With art on every card, the set is complete at 124.
 
+## The re-design — the Green Over the Sunken Court keeps the watches
+
+Batch ten's final art — an Olmec-style carved stone head overgrown
+with moss, eyes closed — is a monument that WAITS, not a fighter, so
+the wave-ten bridge body retires and the card becomes the set's (and
+the game pool's) first TRAP, keeping its name, flavour and artwork
+untouched: **Gaian, 2 mana, common, `Neutralise a creature with cost
+3 or less.`** — the creature-trap price (X one under the card's
+natural cost, card-script.md 0.90's pricing note); it stays in play,
+armed and seen, all week, until a cheap raider walks in, and the
+opponent can bait it with a cheaper cast. The Greenwalker × Ancestor
+bridge line shrinks to the Drowned Press-Gang, the Scout of the Two
+Banners and the Shore Salvagers. The gate checked all 124 (0
+issues); the print re-rendered; set 0.12.2.
+
 ## The brief — batch nine, as sent
 
 ```text
