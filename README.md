@@ -14,10 +14,10 @@ pact, one per faction, cost 5, all rare:
 | Card | Faction · who they are here | Body | Rules text |
 |---|---|---|---|
 | War Drum, Red | Red Banner · the nations' war leader | 3/3 | `Swarm, infiltrate.` |
-| Falling Eagle, Shadow | Dark Legion · the death court's last emperor | 3/3 | `Afterlife.` |
+| Falling Eagle, Shadow | Dark Legion · the death court's last emperor | 3/3 | `Afterlife.` · `Mourn.` |
 | Jade Collar, Beast | Gaian · the jaguar of the forest cities | 3/3 | `Tide.` |
 | No Flag, Blue | House of Nobles · the privateer | 3/3 | `Plunder.` |
-| Shooting Star, White | Empire · the law of the West | 3/3 | `Bodyguard.` |
+| Shooting Star, White | Empire · the law of the West | 3/3 | `Bodyguard.` · `Standoff.` |
 
 The set's background: [`docs/set.md`](docs/set.md). The artwork briefs
 (the image prompts per card): [`docs/manifest_wave1.md`](docs/manifest_wave1.md).

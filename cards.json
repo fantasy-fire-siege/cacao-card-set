@@ -9,12 +9,12 @@
     "subTypes": [
       "Conqueror"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
-    "ruleText": "Swarm, infiltrate.",
+    "ruleText": "Swarm, infiltrate.\nBreach: Put a +1/+1 counter on me.",
     "flavorText": "She does not count her warriors. The drums do it for her.",
     "artist": "",
     "artworkLicensor": ""
@@ -34,7 +34,7 @@
     "loyalty": 1,
     "attack": "3",
     "defense": "3",
-    "ruleText": "Afterlife.",
+    "ruleText": "Afterlife.\nMourn.",
     "flavorText": "They built their city on his lake. The lake still answers.",
     "artist": "",
     "artworkLicensor": ""
@@ -54,7 +54,7 @@
     "loyalty": 1,
     "attack": "3",
     "defense": "3",
-    "ruleText": "Tide.",
+    "ruleText": "Tide.\nArrival: Your host gets +1/+1 today.",
     "flavorText": "The stone cities sleep under the green. The green is not asleep.",
     "artist": "",
     "artworkLicensor": ""
@@ -74,7 +74,7 @@
     "loyalty": 1,
     "attack": "3",
     "defense": "3",
-    "ruleText": "Plunder.",
+    "ruleText": "Plunder.\nOnce: Deal 3 damage to the enemy castle.",
     "flavorText": "No flag flies over his deck but his own, and every port has paid for it.",
     "artist": "",
     "artworkLicensor": ""
@@ -94,7 +94,7 @@
     "loyalty": 1,
     "attack": "3",
     "defense": "3",
-    "ruleText": "Bodyguard.",
+    "ruleText": "Bodyguard.\nStandoff.",
     "flavorText": "Where her warrant is nailed, the town is already quiet.",
     "artist": "",
     "artworkLicensor": ""

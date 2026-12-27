@@ -54,8 +54,9 @@ Save as 5697fccd-dabd-417f-8777-f0ba0dfd2863.webp
 Card: Falling Eagle, Shadow. Creature — Conqueror, faction Dark
 Legion (the Mexica death court on its lake). Cost 4, attack 3, defence
 3, rare.
-Rules text: "Afterlife." (the first time it dies each week, it returns
-to the board at dawn — the emperor comes back).
+Rules text: "Afterlife. Mourn." (the first time it dies each week, it
+returns to the board at dawn; each time another of its owner's
+creatures dies, it gains +1/+0 for good — the dead feed the dead).
 Flavour: "They built their city on his lake. The lake still answers."
 Palette: obsidian black, jade green, bone white, marigold light on
 volcanic stone.
