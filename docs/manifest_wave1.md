@@ -82,8 +82,8 @@ Save as 47a3a512-a678-407c-bd38-804287f45dae.webp
 
 --- 4 · guid 82350690-c475-4d06-92b0-7fb93e82b385 ---
 Card: No Flag, Red. Creature — Conqueror, faction House
-of Nobles (the Brethren of the Coast — the pirates). Cost 4, attack 3,
-defence 3, rare.
+of Nobles (the Brethren of the Coast — the pirates). Cost 3, attack 2,
+defence 2, rare.
 Rules text: "Plunder." (each dusk its hit lands, it gains +1/+0 for
 good — richer with every raid).
 Flavour: "No flag flies over his deck but his own, and every port has

@@ -16,7 +16,7 @@ pact, one per faction, cost 5, all rare:
 | War Drum, Tiponi | Red Banner · the nations' war leader | 2/2 | `Swarm, infiltrate.` |
 | Falling Eagle, Shadow | Dark Legion · the death court's last emperor | 3/3 | `Afterlife.` · `Mourn.` |
 | Jade Collar, Beast | Gaian · the jaguar of the forest cities | 3/3 | `Tide.` |
-| No Flag, Red | House of Nobles · the privateer | 3/3 | `Plunder.` |
+| No Flag, Red | House of Nobles · the privateer | 2/2 | `Plunder.` |
 | Shooting Star, White | Empire · the law of the West | 3/3 | `Bodyguard.` · `Standoff.` |
 
 The set's background: [`docs/set.md`](docs/set.md). The artwork briefs
