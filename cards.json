@@ -9,11 +9,11 @@
     "subTypes": [
       "Conqueror"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
     "attack": "3",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Swarm, infiltrate.",
     "flavorText": "She does not count her warriors. The drums do it for her.",
     "artist": "",
@@ -29,12 +29,12 @@
     "subTypes": [
       "Conqueror"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "4",
-    "defense": "4",
-    "ruleText": "Fatigue, afterlife.",
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Afterlife.",
     "flavorText": "They built their city on his lake. The lake still answers.",
     "artist": "",
     "artworkLicensor": ""
@@ -49,11 +49,11 @@
     "subTypes": [
       "Conqueror"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
     "attack": "3",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Tide.",
     "flavorText": "The stone cities sleep under the green. The green is not asleep.",
     "artist": "",
@@ -69,11 +69,11 @@
     "subTypes": [
       "Conqueror"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
     "attack": "3",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Plunder.",
     "flavorText": "No flag flies over his deck but his own, and every port has paid for it.",
     "artist": "",
@@ -89,11 +89,11 @@
     "subTypes": [
       "Conqueror"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
     "attack": "3",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Bodyguard.",
     "flavorText": "Where her warrant is nailed, the town is already quiet.",
     "artist": "",

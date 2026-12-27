@@ -37,12 +37,13 @@ arrived, and the century after it.
 ## Wave one — the five Conquerors, and who goes where
 
 Power Creep's five heroes come back as single-colour versions of
-themselves — the pact is gone, so each sits inside the 5-drop band
-(card-design.md rule 7); Falling Eagle, Shadow pays fatigue, the one
-price left that bends the band, for its 4/4. The kits share nothing
-with the originals — one printed-only keyword each (card-script.md
-0.65's monsters), and War Drum, Red the raider's pair. The colours
-already know their factions; Cacao gives each its dress:
+themselves — the pact is gone, and the wave prices at FOUR mana, the
+last common slot and the exception with a reason (card-design.md rule
+7): 3/3 bodies, one printed-only keyword each (card-script.md 0.65's
+monsters), War Drum, Red the raider's pair — competitively priced,
+strong, playable regardless of the week. The kits share nothing with
+the originals. The colours already know their factions; Cacao gives
+each its dress:
 
 | Hero | Faction | The dress here |
 |---|---|---|

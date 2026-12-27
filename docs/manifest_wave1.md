@@ -1,11 +1,11 @@
 # Cacao — wave one: the manifest (the five Conquerors)
 
 Five cards (the first batch): one per faction, all rare creatures at
-cost 5, no pact. The Power Creep conquerors' pact was the price that
-let them sit ABOVE the 5-drop band — these sit IN it: 3/4 bodies, and
-Falling Eagle, Shadow pays FATIGUE for its 4/4 (the one price left that
-bends the band, card-design.md rule 7). The set stands alone: no card
-asks for a second colour.
+cost FOUR — the last common slot, and the exception with a reason (a
+rare, a finisher; card-design.md rule 7). 3/3 bodies, one printed-only
+keyword each (card-script.md 0.65's monsters), War Drum, Red the
+raider's pair — competitively priced, strong, playable regardless of
+the week. The set stands alone: no card asks for a second colour.
 
 The whole brief for the image model is the ONE block below — written
 for a fresh session that knows nothing about the set. Paste it whole;
@@ -38,7 +38,7 @@ Rules for every image:
 
 --- 1 · guid 5697fccd-dabd-417f-8777-f0ba0dfd2863 ---
 Card: War Drum, Red. Creature — Conqueror, faction Red
-Banner (the nations of the plains). Cost 5, attack 3, defence 4, rare.
+Banner (the nations of the plains). Cost 4, attack 3, defence 3, rare.
 Rules text: "Swarm, infiltrate." (gains +1 attack for each other
 creature in the host; moats, palisades, passes and thorns do not stop
 it).
@@ -52,11 +52,10 @@ Save as 5697fccd-dabd-417f-8777-f0ba0dfd2863.webp
 
 --- 2 · guid 149e8543-5e9b-48fe-91d9-30dd7924900b ---
 Card: Falling Eagle, Shadow. Creature — Conqueror, faction Dark
-Legion (the Mexica death court on its lake). Cost 5, attack 4, defence
-4, rare.
-Rules text: "Fatigue, afterlife." (it does not attack the day it
-arrives — the price that pays for the body; the first time it dies
-each week, it returns to the board at dawn).
+Legion (the Mexica death court on its lake). Cost 4, attack 3, defence
+3, rare.
+Rules text: "Afterlife." (the first time it dies each week, it returns
+to the board at dawn — the emperor comes back).
 Flavour: "They built their city on his lake. The lake still answers."
 Palette: obsidian black, jade green, bone white, marigold light on
 volcanic stone.
@@ -68,7 +67,7 @@ Save as 149e8543-5e9b-48fe-91d9-30dd7924900b.webp
 
 --- 3 · guid 47a3a512-a678-407c-bd38-804287f45dae ---
 Card: Jade Collar, Beast. Creature — Conqueror, faction Gaian
-(the Maya forest cities). Cost 5, attack 3, defence 4, rare.
+(the Maya forest cities). Cost 4, attack 3, defence 3, rare.
 Rules text: "Tide." (at each dawn it gains +1/+0 — the forest grows as
 the week turns).
 Flavour: "The stone cities sleep under the green. The green is not
@@ -82,8 +81,8 @@ Save as 47a3a512-a678-407c-bd38-804287f45dae.webp
 
 --- 4 · guid 82350690-c475-4d06-92b0-7fb93e82b385 ---
 Card: No Flag, Blue. Creature — Conqueror, faction House
-of Nobles (the Brethren of the Coast — the pirates). Cost 5, attack 3,
-defence 4, rare.
+of Nobles (the Brethren of the Coast — the pirates). Cost 4, attack 3,
+defence 3, rare.
 Rules text: "Plunder." (each dusk its hit lands, it gains +1/+0 for
 good — richer with every raid).
 Flavour: "No flag flies over his deck but his own, and every port has
@@ -97,7 +96,7 @@ Save as 82350690-c475-4d06-92b0-7fb93e82b385.webp
 
 --- 5 · guid ab3fe4b8-0695-46fb-af4c-aa87f026ff8d ---
 Card: Shooting Star, White. Creature — Conqueror, faction Empire
-(the law of the West). Cost 5, attack 3, defence 4, rare.
+(the law of the West). Cost 4, attack 3, defence 3, rare.
 Rules text: "Bodyguard." (while it stands, enemy spells can only
 target creatures with bodyguard — the host walks behind the law).
 Flavour: "Where her warrant is nailed, the town is already quiet."
