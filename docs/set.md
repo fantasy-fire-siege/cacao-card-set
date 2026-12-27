@@ -122,8 +122,8 @@ Enchantment. The landing record is
 
 Ten cards: the three god-claims of "the set's rules" become cards —
 the Feathered Serpent (Gaian, 5, 4/4, flying and tide), the Smoking
-Mirror (a Dark Legion spell, 3, draw one and freeze — the mirror
-speaks in the court's colours now) and the Lord of One Dark House
+Mirror (a Neutral relic, 4, a sacrifice that draws one and flies the
+host) and the Lord of One Dark House
 (Dark Legion, 6, 4/4, indestructible) — the set never points and
 says. Beside them: the five tribal peaces (the pure peace costs 3 as
 a rule; the hole is character, not a discount) and two heavies (the

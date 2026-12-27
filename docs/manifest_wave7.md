@@ -14,9 +14,9 @@ the factions were missing. Three rares: the claims themselves.
 | `490a4156-3405-4b51-93a1-c33879e5d36e` | The Smoking Mirror | Dark Legion · Spell | 3 | `Draw one random card from your faction's pool.` · `Freeze target creature.` |
 | `127457c7-f603-4370-bd06-0cda2d01dee7` | The Lord of One Dark House | Dark Legion · Creature — Ancestor | 6 · 4/4 | `Indestructible.` |
 
-The mirror speaks in the death court's colours now — a spell may
-target, a relic cannot, and its speech freezes (1.15). It is a draw,
-so it is rare.
+The mirror is a relic again — a relic cannot target, so its speech
+carries the whole host instead (the sight flies them past every
+freeze). It is a draw, so it is rare.
 
 ## The five tribal peaces (the defender's tech)
 
