@@ -13,7 +13,7 @@ pact, one per faction, cost 5, all rare:
 
 | Card | Faction · who they are here | Body | Rules text |
 |---|---|---|---|
-| No Flag, Red | Red Banner · the nations. war leader | 2/2 | `Swarm, infiltrate.` |
+| No Flag, Red | Red Banner · the nations' war leader | 2/2 | `Swarm, infiltrate.` |
 | Falling Eagle, Shadow | Dark Legion · the death court's last emperor | 3/3 | `Afterlife.` · `Mourn.` |
 | Jade Collar, Beast | Gaian · the jaguar of the forest cities | 3/3 | `Tide.` |
 | War Drum, Blue | House of Nobles · the privateer | 3/3 | `Plunder.` |
