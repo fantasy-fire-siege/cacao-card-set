@@ -1,6 +1,6 @@
-# Cacao — the Americas, a Fantasy Fire Siege card set
+# Cacao — the New World, a Fantasy Fire Siege card set
 
-The Americas before and after the sail: the nations of the plains, the
+The New World before and after the sail: the nations of the plains, the
 Mexica death court on its lake, the Maya cities asleep under the
 jungle, the Brethren of the Coast, and the law of the West that came
 behind them. Cacao is the bean they all counted — the money of the old
@@ -9,7 +9,7 @@ empires, the treasure the ships went down with.
 ## What's inside — wave one: the five Conquerors
 
 Power Creep's heroes as single-colour versions of themselves — no
-pact, one per faction, cost 5, all rare:
+pact, one per faction, costs 3 and 4, all rare:
 
 | Card | Faction · who they are here | Body | Rules text |
 |---|---|---|---|
@@ -20,7 +20,137 @@ pact, one per faction, cost 5, all rare:
 | Shooting Star, White | Empire · the law of the West | 3/3 | `Bodyguard.` · `Standoff.` |
 
 The set's background: [`docs/set.md`](docs/set.md). The artwork briefs
-(the image prompts per card): [`docs/manifest_wave1.md`](docs/manifest_wave1.md).
+(the image prompts per card): [`docs/manifest_wave1.md`](docs/manifest_wave1.md);
+the wave-two landing record: [`docs/manifest_wave2.md`](docs/manifest_wave2.md).
+
+## The five tribes (from wave two on)
+
+Cacao is a tribal set: each faction dresses one creature type, most
+creatures of a faction carry it, and the set's other cards give it its
+boni. The Conquerors stand above the tribes — leaders, not members.
+
+| Faction | The tribe | Who they are |
+|---|---|---|
+| Red Banner | **Raider** | the honest raid — the war bands and their beasts |
+| Dark Legion | **Ancestor** | the dead who still answer |
+| Gaian | **Greenwalker** | the green that arrives |
+| House of Nobles | **Privateer** | the Brethren — no flag but their own |
+| Empire | **Marshal** | the law of the West |
+
+## Wave two — the homeland and the tribes
+
+Ten cards (batch one of the artwork): six tribal creatures, two cities,
+two spells — two rares:
+
+| Card | Faction · type | Cost · body | Rarity | Rules text |
+|---|---|---|---|---|
+| Storm-Herd Stallion | Red Banner · Raider Beast | 2 · 2/2 | uncommon | `Charge.` · `Arrival: Your Raiders get +1/+0 today.` |
+| Ember-Hawk of the Long Dusk | Red Banner · Raider Beast | 2 · 1/2 | common | `Flying.` · `Fallen: Deal 1 damage to the enemy castle.` |
+| Obsidian Smoke-Jaguar | Dark Legion · Ancestor Beast | 3 · 2/2 | uncommon | `Deadly.` · `Wounded: Deal 1 damage to the enemy castle.` |
+| Marigold Ferry | Dark Legion · Ancestor Spirit | 4 · 2/3 | rare | `Servant.` · `Fallen: Put a 1/1 Ancestor token onto your board.` |
+| Mossbound Warden | Gaian · Greenwalker Beast | 6 · 1/7 | rare | `Sanctuary, bodyguard.` |
+| Jade-Plumed Quetzal | Gaian · Greenwalker Beast | 1 · 1/1 | common | `Tide.` |
+| Cove of the Free Flag | House of Nobles · City | wall 6 | uncommon | `Creatures do not attack the day they arrive.` |
+| Cargo of the Deep | House of Nobles · Spell | 2 | common | `Put a 2/1 Privateer token onto your board.` |
+| The Cacao Road | Empire · City | wall 8 | uncommon | `The first spell you cast each day costs 1 less.` |
+| The Cacao Count | Empire · Spell | 3 | rare | `Draw two random cards from your faction's pool.` |
+
+## Wave three — every faction a tribe
+
+Twenty-two cards (artwork batches two and three): the tribes fill out,
+nine cities join the homeland suite, and the set takes its first
+pacts — the two cross-faction encounters. One rare: the White Buffalo.
+
+| Card | Faction · type | Cost · body | Rarity | Rules text |
+|---|---|---|---|---|
+| Thunderbird of the Open Sky | Red Banner · Raider Spirit | 3 · 2/2 | uncommon | `Flying.` · `Arrival: Deal 1 damage to the enemy castle.` |
+| White Buffalo of the Winter Grass | Red Banner · Raider Beast | 5 · 3/4 | rare | `Sanctuary.` |
+| Spear-Brothers of the Plains | Red Banner · Raider | 3 · 2/3 | uncommon | `Swarm.` |
+| Council of the Talking Grass | Red Banner · City | wall 7 | uncommon | `At most 3 creatures hit your castle each day.` |
+| Mirror-Priestess of Tezcatl | Dark Legion · Ancestor | 3 · 1/3 | uncommon | `Use: Shield target creature.` |
+| Marigold Petal Wraith | Dark Legion · Ancestor Spirit | 2 · 1/2 | common | `Flying.` · `Fallen: Your Ancestors get +1/+0 today.` |
+| Eagle and Jaguar Knights of the Lake Court | Dark Legion · Ancestor | 4 · 3/3 | uncommon | `Dual attack.` |
+| Chinampa Gardens of the Lake City | Dark Legion · City | wall 6 | common | `Your city gives 1 more mana each day.` |
+| Elder of the Ceiba Grove | Gaian · Greenwalker Spirit | 4 · 2/3 | uncommon | `Use: Your Greenwalkers get +1/+1 today.` |
+| Hummingbird Shaman | Gaian · Greenwalker | 1 · 1/1 | common | `Flying.` |
+| Cenote of Echoes | Gaian · City | wall 7 | common | `Each dusk your castle gains 1 defence.` |
+| Ballcourt of the Twins | Gaian · City | wall 7 | uncommon | `Only creatures at dusk damage your castle.` |
+| Brine-Wolf of the Shallows | House of Nobles · Privateer Beast | 2 · 2/1 | common | `Charge.` |
+| Salt-Tattooed Coast-Brother | House of Nobles · Privateer | 3 · 2/2 | common | `Arrival: Put a 1/1 Privateer token onto your board.` |
+| Market of a Hundred Flags | House of Nobles · City | wall 7 | common | `Your city gives 1 more mana each day.` |
+| Council of the Free Flag | House of Nobles · City | wall 8 | uncommon | `Creatures with attack 2 or less deal no damage to your castle.` |
+| First Trade on the Sandbar | House of Nobles · Privateer | 3 · 2/2 | uncommon | `Pact: Empire.` · `Arrival: Gain 2 mana of the battlefield's faction today.` |
+| The Marshals' Ride | Empire · Spell | 2 | common | `Your Marshals get +2/+0 today.` |
+| The Circuit Judge | Empire · Marshal | 4 · 2/3 | uncommon | `Use: Put a +1/+1 counter on target creature.` |
+| The Wagon Circle at Dusk | Empire · City | wall 10 | common | — |
+| Riders of the Long Circuit | Empire · Marshal | 3 · 2/2 | common | `Charge.` · `Arrival: Your Marshals get +1/+0 today.` |
+| Cacao for the Book | Empire · Marshal | 3 · 2/2 | uncommon | `Pact: Red Banner.` · `Arrival: Draw one random card from your faction's pool.` |
+
+The wave-three landing record:
+[`docs/manifest_wave3.md`](docs/manifest_wave3.md).
+
+## Wave four — creatures and warriors
+
+Fourteen cards, all creatures (batch four): a warrior cycle, four
+mythical beasts, five weenies. One rare: the Deathless Champion.
+
+| Card | Faction · type | Cost · body | Rarity | Rules text |
+|---|---|---|---|---|
+| Thunder-Lance War-Painter | Red Banner · Raider | 3 · 2/2 | uncommon | `Arrival: Your Raiders gain ranged today.` |
+| Masked Lord of the Green Court | Gaian · Greenwalker | 3 · 2/2 | common | `Arrival: Your Greenwalkers gain flying today.` |
+| Boarding-Lieutenant of the Brethren | House of Nobles · Privateer | 3 · 2/2 | uncommon | `Arrival: Your Privateers gain overrun today.` |
+| The Marshal's Sergeant | Empire · Marshal | 3 · 2/2 | common | `Arrival: Your Marshals gain deadly today.` |
+| Deathless Champion of the Lake Court | Dark Legion · Ancestor | 5 · 3/3 | rare | `Servant.` · `Afterlife.` |
+| River-Horn Serpent | Red Banner · Raider Beast | 4 · 3/3 | uncommon | `Tide.` |
+| Night-Road Xolo | Dark Legion · Ancestor Beast | 3 · 2/2 | uncommon | `Infiltrate.` |
+| Dusk-Wing Bat Spirit | Gaian · Greenwalker Spirit | 2 · 2/2 | uncommon | `Flying, fatigue.` |
+| The Oracle Macaw | House of Nobles · Privateer Beast | 3 · 1/3 | uncommon | `Use: Draw one random card from your faction's pool.` |
+| Tallgrass Gopher Scout | Red Banner · Raider Beast | 1 · 1/1 | common | `Infiltrate.` |
+| Marigold Ember-Mouse | Dark Legion · Ancestor Beast | 1 · 1/1 | common | `Mourn.` |
+| Orchid Tree-Frog | Gaian · Greenwalker Beast | 1 · 1/1 | common | `Swarm.` |
+| Cacao-Pod Crab | House of Nobles · Privateer Beast | 1 · 1/2 | common | `Charge.` |
+| Prairie-Dog Deputy | Empire · Marshal Beast | 1 · 1/1 | common | `Ranged.` |
+
+The wave-four landing record:
+[`docs/manifest_wave4.md`](docs/manifest_wave4.md).
+
+## Wave five — the chiefs and the band
+
+Seven cards (data landed, artwork briefed in
+[`docs/manifest_wave5.md`](docs/manifest_wave5.md)): the set's first
+CHIEFs — the lords, one per tribe, cost 3 at 2/2: War-Chief of the
+Plains, Steward of the Sunken Court, Rootmother of the Grove, Captain
+of the Free Flag, The Marshal's Major — and its first BAND bodies,
+Shield-Bearers of the Plains and Bone-Drummers of the Lake (3, 2/3).
+The two keywords are the game's new evergreens (card-script.md 0.94).
+
+## Wave six — fighters in motion
+
+Twelve cards (batch five), all at cost 2 — the trick-slot wave, and
+the wave that completes the set's card types: its first RELIC (Staff
+Games on the Sandbar, the Neutral prize) and its first ENCHANTMENT
+(Ribbon-Dance of the Two Courts). Six spells, five creatures, no
+rare. The landing record is
+[`docs/manifest_wave6.md`](docs/manifest_wave6.md).
+
+## Wave seven — the gods by their claims
+
+Ten cards: the set's mythic capstone — the three claims of
+[`docs/set.md`](docs/set.md) become cards (The Feathered Serpent, The
+Smoking Mirror, The Lord of One Dark House — all rare), beside the
+five tribal peaces (the defender's tech — the hole is the discount)
+and two heavies (The Prize Galleon, The Posse's Ring). The art brief
+is [`docs/manifest_wave7.md`](docs/manifest_wave7.md).
+
+## Wave eight — the defender's answers
+
+Thirteen cards, ALL spells: eleven removal and protection spells (the
+ANSWERS — freeze, weaken, destroy, the edict, the blast, the wipe,
+ward, wall — one form per card, priced by the scale) and the set's
+answer to the chiefs (the Marigold Tithe destroys what a +1/+1
+counter has raised). One rare: the wipe (The Road Is Cleared). The
+landing record and the art brief are
+[`docs/manifest_wave8.md`](docs/manifest_wave8.md).
 
 ## What a set is
 

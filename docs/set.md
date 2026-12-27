@@ -1,7 +1,7 @@
 # Cacao — the set's background
 
 A set re-dresses the canon, never redefines it (`docs/FACTIONS.md` in
-the game). Cacao's period is the Americas — the century the sail
+the game). Cacao's period is the New World — the century the sail
 arrived, and the century after it.
 
 ## The five factions, dressed
@@ -52,3 +52,89 @@ each its dress:
 | Jade Collar, Beast | Gaian | the jaguar of the forest cities — the green is not asleep |
 | No Flag, Red | House of Nobles | the privateer — no flag but his own, and a crew at his back |
 | Shooting Star, White | Empire | the law of the West — where her warrant is nailed, the town is already quiet |
+
+## The five tribes
+
+Cacao is a tribal set. Each faction dresses one creature type — most
+creatures of a faction carry it, and the set's other cards give it its
+boni. The tribe lines are the card script's own: the host buff by
+tribe (`Your Raiders get +1/+0 today.`), the tribal token (`Put a 2/1
+Privateer token onto your board.`), the tribe cost cut, and the peace
+that leaves one tribe out. Tribe names form their regular plural — the
+script matches them that way.
+
+| Faction | The tribe | Who they are |
+|---|---|---|
+| Red Banner | **Raider** | the honest raid — the war bands and their beasts |
+| Dark Legion | **Ancestor** | the dead who still answer — the risen courtiers of the sunken court |
+| Gaian | **Greenwalker** | the green that arrives — the keepers and creatures of the forest cities |
+| House of Nobles | **Privateer** | the Brethren — no flag but their own |
+| Empire | **Marshal** | the law of the West — the warrant, the badge, the count |
+
+The five Conquerors (wave one) stand above the tribes: leaders, not
+members. Every wave adds bodies to a tribe and cards that feed it; the
+Empire's Marshals and most Privateer bodies are still to come.
+
+## Wave two — the homeland and the tribes
+
+The first batch of artwork after the Conquerors lands ten cards: six
+tribal creatures, two cities (the homelands) and two spells — two
+rares (Marigold Ferry, The Cacao Count). The full table is in the
+README; the landing record is
+[`manifest_wave2.md`](manifest_wave2.md).
+
+## Wave three — the tribes at full strength
+
+Twenty-two more cards (batches two and three): every tribe now has
+bodies, a homeland city and a pump of its own; the homeland suite
+grows to nine cities; and the set takes its first PACTS — the two
+cross-faction encounters (First Trade on the Sandbar, Cacao for the
+Book), the Brethren and the law reaching into each other's colours.
+One rare: the White Buffalo, one in a generation. The landing record
+is [`manifest_wave3.md`](manifest_wave3.md).
+
+## Wave four — creatures and warriors
+
+Fourteen cards, all creatures (batch four): a warrior cycle — one per
+tribe, each granting its tribe a keyword on arrival — four mythical
+beasts, and five weenies at one mana, one per tribe. One rare: the
+Deathless Champion of the Lake Court. The landing record is
+[`manifest_wave4.md`](manifest_wave4.md).
+
+## Wave five — the chiefs and the band
+
+Seven cards: the LORDS arrive — one chief per tribe (cost 3, 2/2,
+"Chief."), the standing +1/+1 that makes a tribe hold together — and
+the first two band bodies (cost 3, 2/3, "Band."), the muster by count.
+The two keywords are the game's new evergreens (card-script.md 0.94);
+the art is briefed in [`manifest_wave5.md`](manifest_wave5.md).
+
+## Wave six — fighters in motion
+
+Twelve cards from the motion batch: the trick-slot wave, all at cost
+2 — six spells (the gallop, the forms, the deck games, the gully
+leap, the lasso), five creatures (the dancers and runners), and the
+card types the set was missing: its first Relic and its first
+Enchantment. The landing record is
+[`manifest_wave6.md`](manifest_wave6.md).
+
+## Wave seven — the gods by their claims
+
+Ten cards: the three god-claims of "the set's rules" become cards —
+the Feathered Serpent (Gaian, 6, 4/4, flying), the Smoking Mirror (a
+Neutral relic, 3, a sacrifice of two) and the Lord of One Dark House
+(Dark Legion, 6, 4/4, indestructible) — the set never points and
+says. Beside them: the five tribal peaces (the pure peace costs 3 as
+a rule; the hole is the discount) and two heavies (the Prize Galleon,
+plunder; the Posse's Ring, bodyguard). The art brief is
+[`manifest_wave7.md`](manifest_wave7.md).
+
+## Wave eight — the defender's answers
+
+Thirteen cards, ALL spells — creatures march for the attacker, so the
+defence is paper: eleven answers — freeze twice (the hold and the
+1-mana snare), the bolt (the orchid's answer), weaken twice, destroy
+twice (the roll and the struck name), the edict, the blast, the wipe,
+ward and wall — and the tithe that eats what the chiefs have raised.
+One rare: the wipe. The landing record and the art brief are
+[`manifest_wave8.md`](manifest_wave8.md).

@@ -16,7 +16,7 @@ and its own palette and scene.
 
 ```text
 You generate card artwork for a print-and-play card game: the set
-"Cacao — the Americas" (Fantasy Fire Siege). Five cards follow.
+"Cacao — the New World" (Fantasy Fire Siege). Five cards follow.
 Generate exactly one image per card.
 
 Rules for every image:
