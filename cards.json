@@ -1,7 +1,7 @@
 [
   {
     "guid": "5697fccd-dabd-417f-8777-f0ba0dfd2863",
-    "name": "War Drum, Red",
+    "name": "No Flag, Red",
     "faction": "redBanner",
     "type": "Creature",
     "typeLine": "Creature — Conqueror",
@@ -13,7 +13,7 @@
     "rarity": "rare",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Swarm, infiltrate.\nBreach: Put a +1/+1 counter on me.",
     "flavorText": "She does not count her warriors. The drums do it for her.",
     "artist": "",
@@ -61,7 +61,7 @@
   },
   {
     "guid": "82350690-c475-4d06-92b0-7fb93e82b385",
-    "name": "No Flag, Blue",
+    "name": "War Drum, Blue",
     "faction": "houseOfNobles",
     "type": "Creature",
     "typeLine": "Creature — Conqueror",
