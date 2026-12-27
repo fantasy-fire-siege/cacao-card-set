@@ -184,3 +184,21 @@ per faction — and the artwork the waves of five and ten had waited
 for: the chiefs, the band bodies and the bridges. Every card of the
 set carries its artwork now. The landing record and the art brief
 are [`manifest_wave11.md`](manifest_wave11.md).
+
+## Wave twelve — the heavies and the altars
+
+The set's heavies were thin (five cards at 5 mana, two at 6), so
+wave twelve is nine cards, zero rares: five MYTHICAL BODIES, one per
+faction, plain or one simple line — the Old Bull of the Tall Grass
+(Red Banner, 5, 3/4), the Bone Standard (Dark Legion, 6, 3/4), the
+Ceiba That Walks (Gaian, 6, 4/4), the Old One of the Shallows (House
+of Nobles, 6, 3/4) and the Brass Hawk (Empire, 5, 3/3 flying) — and
+the set's first four SACRIFICE OUTLETS, cheap and feed-priced: the
+Feast Before the Raid (Red Banner, 1, +2 faction mana), the Offering
+at the Stair (Dark Legion, 2, 2 to the castle), Walk the Plank
+(House of Nobles, 2, +2 battlefield mana) and the Requisition
+(Empire, 1, +2 relic mana). The deaths are real — Fallen triggers
+fire, mourn feeds, afterlife loops pay daily, the token mills become
+engines — and the power table runs before the batch closes
+(card-design.md 8.5). The landing record and the art brief are
+[`manifest_wave12.md`](manifest_wave12.md).

@@ -2377,5 +2377,188 @@
     "flavorText": "The stone city pays its depth in silence.",
     "artist": "",
     "artworkLicensor": ""
+  },
+  {
+    "guid": "925f85f0-9c06-44f7-967c-e9863e1d605a",
+    "name": "The Old Bull of the Tall Grass",
+    "faction": "redBanner",
+    "type": "Creature",
+    "typeLine": "Creature — Raider Beast",
+    "subType": "Raider",
+    "subTypes": [
+      "Raider",
+      "Beast"
+    ],
+    "cost": 5,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "4",
+    "ruleText": "",
+    "flavorText": "He has outlived every raid that found him.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "a8579201-cc78-44d1-8c09-560f56bc3b00",
+    "name": "The Bone Standard",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature — Ancestor",
+    "subType": "Ancestor",
+    "subTypes": [
+      "Ancestor"
+    ],
+    "cost": 6,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "4",
+    "ruleText": "",
+    "flavorText": "Not raised. It walks.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "5c014afb-8d0d-4d5e-b00a-c0f3b969f92e",
+    "name": "The Ceiba That Walks",
+    "faction": "gaian",
+    "type": "Creature",
+    "typeLine": "Creature — Greenwalker",
+    "subType": "Greenwalker",
+    "subTypes": [
+      "Greenwalker"
+    ],
+    "cost": 6,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "4",
+    "defense": "4",
+    "ruleText": "",
+    "flavorText": "The forest does not march. This one does.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "23af59cd-3bb4-4a95-a58f-f93e4e729cf3",
+    "name": "The Old One of the Shallows",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature — Privateer Beast",
+    "subType": "Privateer",
+    "subTypes": [
+      "Privateer",
+      "Beast"
+    ],
+    "cost": 6,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "4",
+    "ruleText": "",
+    "flavorText": "The charts mark it as a reef.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "7c0f8e59-b809-4130-910c-2e730edcacd4",
+    "name": "The Brass Hawk",
+    "faction": "empire",
+    "type": "Creature",
+    "typeLine": "Creature — Marshal Beast",
+    "subType": "Marshal",
+    "subTypes": [
+      "Marshal",
+      "Beast"
+    ],
+    "cost": 5,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Flying.",
+    "flavorText": "Where it circles, the warrant is already served.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "90268644-ed21-4415-9706-7975f2ca98f6",
+    "name": "The Feast Before the Raid",
+    "faction": "redBanner",
+    "type": "Creature",
+    "typeLine": "Creature — Raider",
+    "subType": "Raider",
+    "subTypes": [
+      "Raider"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Sacrifice another creature: Gain 2 Red Banner mana today.",
+    "flavorText": "Nobody rides on an empty stomach.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "5e31f610-fac3-4b16-b5e2-ff9ac59f64de",
+    "name": "The Offering at the Stair",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature — Ancestor",
+    "subType": "Ancestor",
+    "subTypes": [
+      "Ancestor"
+    ],
+    "cost": 2,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "2",
+    "ruleText": "Sacrifice another creature: Deal 2 damage to the enemy castle.",
+    "flavorText": "What goes down the stair serves the court below.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "d299273e-9700-4ac7-bb39-4693d8813e02",
+    "name": "Walk the Plank",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature — Privateer",
+    "subType": "Privateer",
+    "subTypes": [
+      "Privateer"
+    ],
+    "cost": 2,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "2",
+    "ruleText": "Sacrifice another creature: Gain 2 mana of the battlefield's faction today.",
+    "flavorText": "A short walk, a long welcome.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "b681415c-422f-4ecb-beed-81d75913cc27",
+    "name": "The Requisition",
+    "faction": "empire",
+    "type": "Creature",
+    "typeLine": "Creature — Marshal",
+    "subType": "Marshal",
+    "subTypes": [
+      "Marshal"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Sacrifice another creature: Gain 2 relic mana today.",
+    "flavorText": "Everything is counted. Some things twice.",
+    "artist": "",
+    "artworkLicensor": ""
   }
 ]
