@@ -33,15 +33,16 @@ cannot burn what it sells — the set reads both sides of the torch.
 
 ## Landing
 
-Data only — the art goes out as batch twelve (the brief below; guids
-fixed at data time, all ten await their painter). `npm run check` —
-143 cards, 139 ok, 4 ok with warnings (the wave-twelve plain bodies,
-still the wave's honest design), 0 rejected — with ffs-rules 0.96
-(synced and pushed ebb52ac BEFORE the wave landed). The six traited
-cities' prints re-rendered (faces carry the trait line now); the ten
-new cards render their faces when their artwork lands, and the set
-preview rebuilds then too (it needs every face in the repo). Set
-0.14.0.
+Data landed first (0.14.0); batch thirteen's artwork LANDED WITH THE
+PRINTS at 0.15.8 — five QA rounds on the generator's side (the Buddha
+effigy caught and redone as a blocky Mexica idol; bare-breasted dancer
+redone clothed; crew silhouettes zoom-verified off the galleon; the
+Scorch Line's moon removed with an image edit, column verified to
+specks; a smoke-first prompt with zero fire words finally gave the
+Dancer its coil). `npm run check` — 147 cards, 146 ok, 1 warning, 0
+rejected. The ten faces rendered, CARDS.md and the browsable PDF
+rebuilt (14 pages, 7.0 MB — every face in the repo at last), and the
+set preview ships complete. Set 0.14.0 → 0.15.8.
 
 | guid | Card | Faction · type | Cost · body | Rarity | Rules text |
 |---|---|---|---|---|---|

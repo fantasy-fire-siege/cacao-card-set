@@ -224,8 +224,9 @@ uncommon-body rule bent knowingly).
 
 ## Wave thirteen — the fire
 
-Ten cards (batch thirteen pending — the brief is in the manifest),
-zero rares: five BURN-BEARERS, one
+Ten cards (batch thirteen — the artwork landed, five QA rounds and an
+image edit for the Scorch Line's rogue moon), zero rares: five
+BURN-BEARERS, one
 per faction — Fire-Drive Runner (Red Banner, 2, 2/1), the Smoke Dancer
 (Dark Legion, 3, 1/3), Cane-Fire Keeper (Gaian, 3, 2/2), the Torch
 Galleon (House of Nobles, 4, 3/3) and the Scorch Line (Empire, 4, 2/4)
