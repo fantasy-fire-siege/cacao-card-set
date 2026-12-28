@@ -2737,5 +2737,110 @@
     "flavorText": "Stick, cord, and patience: the oldest law of light.",
     "artist": "",
     "artworkLicensor": ""
+  },
+  {
+    "guid": "bbb08724-1679-4e8e-9aa9-b33180049ce3",
+    "name": "The Bear Mother of the Plains",
+    "faction": "redBanner",
+    "type": "Creature",
+    "typeLine": "Creature — Raider Spirit",
+    "subType": "Raider",
+    "subTypes": [
+      "Raider",
+      "Spirit"
+    ],
+    "cost": 5,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "4",
+    "ruleText": "Bodyguard.",
+    "flavorText": "The first cob of every harvest is hers. The whole plain is safer for it.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "20089a6a-7193-4a3c-8b84-b03b0032181d",
+    "name": "The Black Hound of the Sunken Court",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature — Ancestor Spirit",
+    "subType": "Ancestor",
+    "subTypes": [
+      "Ancestor",
+      "Spirit"
+    ],
+    "cost": 6,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "4",
+    "ruleText": "Mourn.",
+    "flavorText": "Three lanterns came up the causeway, and the court counted them kin.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "fc2b884e-9f4e-4324-9a7b-c065da165b9c",
+    "name": "The Green Jaguar of the Grove",
+    "faction": "gaian",
+    "type": "Creature",
+    "typeLine": "Creature — Greenwalker Spirit",
+    "subType": "Greenwalker",
+    "subTypes": [
+      "Greenwalker",
+      "Spirit"
+    ],
+    "cost": 5,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Infiltrate.",
+    "flavorText": "One green stone, and the grove keeps the rest.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "a3d54439-2a25-44eb-a56b-78161af64cac",
+    "name": "The Blue Frigatebird of the Cove",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature — Privateer Spirit",
+    "subType": "Privateer",
+    "subTypes": [
+      "Privateer",
+      "Spirit"
+    ],
+    "cost": 5,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Flying.",
+    "flavorText": "The masts stay bare so the sky stays friendly.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "d155a9c3-9f7b-40da-b444-926ae8722c82",
+    "name": "The Blue Deity of the Cove",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature — Privateer Spirit",
+    "subType": "Privateer",
+    "subTypes": [
+      "Privateer",
+      "Spirit"
+    ],
+    "cost": 6,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "4",
+    "defense": "4",
+    "ruleText": "",
+    "flavorText": "The lagoon takes the pods and gives the water back sweet.",
+    "artist": "",
+    "artworkLicensor": ""
   }
 ]
