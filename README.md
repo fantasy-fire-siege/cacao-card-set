@@ -19,10 +19,6 @@ pact, one per faction, costs 3 and 4, all rare:
 | No Flag, Red | House of Nobles · the privateer | 2/2 | `Plunder.` |
 | Shooting Star, White | Empire · the law of the West | 3/3 | `Bodyguard.` · `Standoff.` |
 
-The set's background: [`docs/set.md`](docs/set.md). The artwork briefs
-(the image prompts per card): [`docs/manifest_wave1.md`](docs/manifest_wave1.md);
-the wave-two landing record: [`docs/manifest_wave2.md`](docs/manifest_wave2.md).
-
 ## The five tribes (from wave two on)
 
 Cacao is a tribal set: each faction dresses one creature type, most
@@ -85,9 +81,6 @@ pacts — the two cross-faction encounters. One rare: the White Buffalo.
 | Riders of the Long Circuit | Empire · Marshal | 3 · 2/2 | common | `Charge.` · `Arrival: Your Marshals get +1/+0 today.` |
 | Cacao for the Book | Empire · Marshal | 3 · 2/2 | uncommon | `Pact: Red Banner.` · `Arrival: Draw one random card from your faction's pool.` |
 
-The wave-three landing record:
-[`docs/manifest_wave3.md`](docs/manifest_wave3.md).
-
 ## Wave four — creatures and warriors
 
 Fourteen cards, all creatures (batch four): a warrior cycle, four
@@ -110,13 +103,9 @@ mythical beasts, five weenies. One rare: the Deathless Champion.
 | Cacao-Pod Crab | House of Nobles · Privateer Beast | 1 · 1/2 | common | `Charge.` |
 | Prairie-Dog Deputy | Empire · Marshal Beast | 1 · 1/1 | common | `Ranged.` |
 
-The wave-four landing record:
-[`docs/manifest_wave4.md`](docs/manifest_wave4.md).
-
 ## Wave five — the chiefs and the band
 
-Seven cards (data landed, artwork briefed in
-[`docs/manifest_wave5.md`](docs/manifest_wave5.md)): the set's first
+Seven cards: the set's first
 CHIEFs — the lords, one per tribe, cost 3 at 2/2: War-Chief of the
 Plains, Steward of the Sunken Court, Rootmother of the Grove, Captain
 of the Free Flag, The Marshal's Major — and its first BAND bodies,
@@ -130,8 +119,7 @@ completes the set's card types: its first RELIC (Staff Games on the
 Sandbar, the Neutral prize) and its first ENCHANTMENT (Ribbon-Dance
 of the Two Courts). Six spells, five creatures — and one RARE since
 1.13: the Tallgrass Gallop (5 mana, the whole host's extra hit — the
-Hourglass Vault's price). The landing record is
-[`docs/manifest_wave6.md`](docs/manifest_wave6.md).
+Hourglass Vault's price).
 
 ## Wave seven — the gods by their claims
 
@@ -140,8 +128,7 @@ Ten cards: the set's mythic capstone — the three claims of
 Smoking Mirror, The Lord of One Dark House — all rare), beside the
 five tribal peaces (the defender's tech — the hole is character, not
 a discount) and two heavies (The Prize Galleon, The Posse's Ring).
-The art brief is
-[`docs/manifest_wave7.md`](docs/manifest_wave7.md).
+
 
 ## Wave eight — the defender's answers
 
@@ -149,9 +136,7 @@ Thirteen cards, ALL spells: eleven removal and protection spells (the
 ANSWERS — freeze, weaken, destroy, the edict, the blast, the wipe,
 ward, wall — one form per card, priced by the scale) and the set's
 answer to the chiefs (the Marigold Tithe destroys what a +1/+1
-counter has raised). One rare: the wipe (The Road Is Cleared). The
-landing record and the art brief are
-[`docs/manifest_wave8.md`](docs/manifest_wave8.md). (Re-price and
+counter has raised). One rare: the wipe (The Road Is Cleared). (Re-price and
 re-design: the Road Is Cleared is now the set's second ENCHANTMENT —
 the injunction, 2 mana, `Enchanted creature cannot attack.` — see
 1.15.)
@@ -162,8 +147,7 @@ Twelve spells (batch eight): the elemental schools of the five tribes
 — fire, death, green, water and wind, law-light — and two omens (the
 Comet Sign reads as Empire, the Rainbow Serpent's Blessing as Gaian:
 a spell may not be Neutral). Two rares: the Smoke Mirror's speech and
-the Comet. The landing record is
-[`docs/manifest_wave9.md`](docs/manifest_wave9.md).
+the Comet.
 
 ## Wave ten — the bridges
 
@@ -174,10 +158,7 @@ Greenwalker × Ancestor; the Shore Salvagers: Privateer × Raider) —
 a tribal hand draws on more than one faction's support — and two
 re-prices: the Feathered Serpent (5 mana, 4/4, flying and tide) and
 the Warrant Reads True (3 mana). (Re-designed: the Green Over the
-Sunken Court is now the set's first TRAP — see
-[`docs/manifest_wave11.md`](docs/manifest_wave11.md).) The landing
-record and the bridges' art brief are
-[`docs/manifest_wave10.md`](docs/manifest_wave10.md).
+Sunken Court is now the set's first TRAP.)
 
 ## Wave eleven — the treasury and the wards
 
@@ -193,9 +174,7 @@ ten landed the wave's five tribal cities — the bonus defending the
 way the tribe fights, one per faction (the Hedge That Wakes, the
 Gate Ledger, the Signal Fires, the Quiet Anchorage, the Sunken
 Court) — and the artwork the waves of five and ten had waited for:
-every card of the set carries its art now, 124 cards. The landing
-record and the art brief are
-[`docs/manifest_wave11.md`](docs/manifest_wave11.md).
+every card of the set carries its art now, 124 cards.
 
 ## Wave twelve — the heavies and the altars
 
@@ -212,8 +191,7 @@ castle), Walk the Plank (House of Nobles, 2, +2 battlefield mana)
 and the Requisition (Empire, 1, +2 relic mana). The deaths are real:
 `Fallen:` fires, mourn feeds, afterlife loops pay daily, and the
 token mills become engines. The power table runs before the batch
-closes (card-design.md 8.5). The landing record and the art brief
-are [`docs/manifest_wave12.md`](docs/manifest_wave12.md). **The
+closes (card-design.md 8.5). **The
 power table ran (2026-12-28, 1056 cards) and the wave closes as
 designed**: the Old Bull lands on the White Buffalo's row (608 vs
 609 — the uncommon twin, 7.2's rule made visible), the 6-costs sit
@@ -242,8 +220,6 @@ the Green Jaguar of the Grove (Gaian, 5, 4/4, infiltrate) and the
 Blue Deity of the Cove (House of Nobles, 6,
 4/4, standoff: the lagoon takes the pods and gives the water back
 sweet). All uncommon (a big animal is an uncommon body, however big).
-The landing record
-is [`docs/manifest_wave14.md`](docs/manifest_wave14.md).
 
 ## Wave thirteen — the fire
 
@@ -263,8 +239,7 @@ and red cities take the FIREPROOF trait beside their lines — `This
 city can't burn.` — the Cove, the Market, the Council of the Free
 Flag, the Quiet Anchorage, the Council of the Talking Grass and the
 Signal Fires (a suppress opens the window for its day). The art goes
-out as batch twelve; the landing record and the brief are
-[`docs/manifest_wave13.md`](docs/manifest_wave13.md).
+out as batch thirteen.
 
 ## What a set is
 
