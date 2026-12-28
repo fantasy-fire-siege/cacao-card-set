@@ -230,6 +230,21 @@ Standard, the Ceiba That Walks and the Old One of the Shallows are
 uncommon enchantment boons — only the Old Bull and the Brass Hawk
 stay creatures. See the wave manifest's re-speccing note.
 
+## Wave fourteen — the spirit patrons
+
+Five cards (batch twelve — the artwork landed WITH the cards): the
+four AZTEC SPIRIT PATRONS, one per colour that keeps a patron, each
+its faction's tribe (a Raider Spirit counts for the muster) with one
+simple line — the Bear Mother of the Plains (Red Banner, 5, 3/4,
+bodyguard), the Black Hound of the Sunken Court (Dark Legion, 6, 3/4,
+mourn — the outlets' burials feed it), the Green Jaguar of the Grove
+(Gaian, 5, 3/3, infiltrate) and the Blue Frigatebird of the Cove
+(House of Nobles, 5, 3/3, flying, the Brass Hawk's mirror) — plus the
+restored Blue Deity of the Cove (House of Nobles, 6, 4/4, plain: the
+lagoon takes the pods and gives the water back sweet). All uncommon
+(a big animal is an uncommon body, however big). The landing record
+is [`docs/manifest_wave14.md`](docs/manifest_wave14.md).
+
 ## Wave thirteen — the fire
 
 Ten cards (batch twelve pending), zero rares: five BURN-BEARERS, one
