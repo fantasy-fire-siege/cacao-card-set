@@ -6,16 +6,17 @@ spectral rework). Each patron is a giant spirit animal meeting its
 people in its own homeland while they offer up a single held object;
 each is a PATRON SPIRIT — no faction tribal type, none of the
 chief-and-muster counting (the user call, 0.15.2) — one simple line,
-all uncommon, the bodies pushed to the band's top (a big animal is an
+all uncommon, the bodies pushed hard past the bands (a big animal is an
 uncommon body, however big — card-design.md 7.2).
 
-- **The Bear Mother of the Plains** — Red Banner, 5 · 3/5, `Bodyguard.`
+- **The Bear Mother of the Plains** — Red Banner, 5 · 5/5, `Bodyguard.`
   — the mother stands over her band (the first cob of the harvest is
   hers).
 - **The Black Hound of the Sunken Court** — Dark Legion, 6 · 4/4,
-  `Mourn.` — the court's own evergreen: the hound fattens on grief, and
-  the wave-twelve outlets' burials feed it.
-- **The Green Jaguar of the Grove** — Gaian, 5 · 3/4, `Infiltrate.` —
+  `Mourn, deadly.` — the court's own evergreen: the hound fattens on
+  grief, the outlets' burials feed it, and what kills it hits the
+  castle on the way down.
+- **The Green Jaguar of the Grove** — Gaian, 5 · 4/4, `Infiltrate.` —
   the mist-woven elder forester; no wall holds it.
 - **The Blue Deity of the Cove** — House of Nobles, 6 · 4/4, `Standoff.`
   — the colossal lagoon deity stares down every dawn.
@@ -38,11 +39,13 @@ with warnings (the Old Bull and the Blue Deity, the wave's honest
 plain bodies), 0 rejected — and the prints rendered. The wave
 THIRTEEN cards still wait for their fire-wave art batch; the set
 preview rebuilds when every face is home. Set 0.15.0; the frigatebird
-withdrawn at 0.15.1; the patrons de-tribalised and pushed at 0.15.2.
+withdrawn at 0.15.1; the patrons de-tribalised and pushed at 0.15.2,
+the bodies at the user's numbers and the hound's deadly added at
+0.15.3/0.15.4 (5/5, 4/4, 4/4).
 
 | guid | Card | Faction · type | Cost · body | Rarity | Rules text |
 |---|---|---|---|---|---|
-| `bbb08724-1679-4e8e-9aa9-b33180049ce3` | The Bear Mother of the Plains | Red Banner · Creature — Raider Spirit | 5 · 3/4 | uncommon | `Bodyguard.` |
-| `20089a6a-7193-4a3c-8b84-b03b0032181d` | The Black Hound of the Sunken Court | Dark Legion · Creature — Ancestor Spirit | 6 · 3/4 | uncommon | `Mourn.` |
-| `fc2b884e-9f4e-4324-9a7b-c065da165b9c` | The Green Jaguar of the Grove | Gaian · Creature — Greenwalker Spirit | 5 · 3/3 | uncommon | `Infiltrate.` |
-| `d155a9c3-9f7b-40da-b444-926ae8722c82` | The Blue Deity of the Cove | House of Nobles · Creature — Privateer Spirit | 6 · 4/4 | uncommon | *(none)* |
+| `bbb08724-1679-4e8e-9aa9-b33180049ce3` | The Bear Mother of the Plains | Red Banner · Creature — Patron Spirit | 5 · 5/5 | uncommon | `Bodyguard.` |
+| `20089a6a-7193-4a3c-8b84-b03b0032181d` | The Black Hound of the Sunken Court | Dark Legion · Creature — Patron Spirit | 6 · 4/4 | uncommon | `Mourn, deadly.` |
+| `fc2b884e-9f4e-4324-9a7b-c065da165b9c` | The Green Jaguar of the Grove | Gaian · Creature — Patron Spirit | 5 · 4/4 | uncommon | `Infiltrate.` |
+| `d155a9c3-9f7b-40da-b444-926ae8722c82` | The Blue Deity of the Cove | House of Nobles · Creature — Patron Spirit | 6 · 4/4 | uncommon | `Standoff.` |
