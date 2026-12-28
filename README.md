@@ -223,7 +223,12 @@ the three mana outlets measure hot only against the sim's own
 fast-mana family (the Requisition 166, the Feast 211 — beside
 Moonshine Ring's 921 and Workshop Hand's 963: the pilot spends
 bodies freely, a human values them — 8.1's judgement over the
-number). Watch in play, tune when play says so.
+number). Watch in play, tune when play says so. **The wave's back
+half was re-specced (0.14.1, card-script.md 0.97/0.98)**: the three
+mana givers are rare ARMED-BEARER ENCHANTMENTS now, and the Bone
+Standard, the Ceiba That Walks and the Old One of the Shallows are
+uncommon enchantment boons — only the Old Bull and the Brass Hawk
+stay creatures. See the wave manifest's re-speccing note.
 
 ## Wave thirteen — the fire
 
@@ -234,9 +239,8 @@ Galleon (House of Nobles, 4, 3/3) and the Scorch Line (Empire, 4, 2/4)
 — and five FIRE CARDS: the Canebrake Fire (Red Banner, 2, the pure
 chance), Ember of the Old Gods (Dark Legion, 4, the chance on a ram of
 2), the Wet Season (Gaian, 1) and the Salt-Rain Squall (House of
-Nobles, 2, the douse with a ward of 2) — the set's first
-extinguishes — and the Fire-Drill (Neutral relic, 4, `Use:` once a
-day). BURN is the game's newest evergreen and its first printed
+Nobles, 2, the cleanse with a ward of 2) — the set's first CLEANSes —
+and the Fire-Drill (Neutral relic, 4, `Use:` once a day). BURN is the game's newest evergreen and its first printed
 CHANCE (card-script.md 0.96): the roll is the seed's hash, the fire is
 a state, and the burning city eats 1 at each dusk's end. The six blue
 and red cities take the FIREPROOF trait beside their lines — `This

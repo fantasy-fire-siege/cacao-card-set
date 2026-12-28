@@ -198,3 +198,21 @@ granary shape). Verdict, per row:
   when play says so, not when the table does.
 - **Cargo of the Deep** rose 101 → 94 — the token mill gained its
   payoffs, the loop the wave was built for.
+
+## The re-speccing (0.14.1, card-script.md 0.97/0.98)
+
+The wave's back half changed its shape after the fire shipped: the
+THREE MANA GIVERS leave the body count and become RARE ARMED-BEARER
+ENCHANTMENTS — `Enchanted creature has Sacrifice another creature: …`
+(the Feast Before the Raid 2, Walk the Plank 3, the Requisition 2):
+once a day the bearer buries another body for the payoff and sits its
+attack out; the death is real. And THREE OF THE FIVE MYTHS stop being
+creatures — the Bone Standard 4, the Ceiba That Walks 4 and the Old
+One of the Shallows 5 are UNCOMMON ENCHANTMENT BOONS now (+3/+3;
++2/+2 with overrun; +2/+3 with deadly): the myth rides whoever bears
+it. The Old Bull and the Brass Hawk stay creatures — one plain body
+remains the wave's honest warning (gate 143: 142 ok, 1 warning, 0
+rejected). Guids, names, flavour and artwork unchanged; the six faces
+re-rendered. Wave thirteen's two answers say Cleanse now (0.98 — the
+status ledger's one answer), and the fire wave's art brief is
+unchanged.

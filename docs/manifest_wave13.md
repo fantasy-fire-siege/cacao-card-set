@@ -25,9 +25,9 @@ cannot burn what it sells — the set reads both sides of the torch.
   4·3/3 and the Scorch Line 4·2/4 hold the uncommon bands.
 - **The spells** — the Canebrake Fire 2 is the pure chance; Ember of
   the Old Gods 4 rides the fire on a certain ram of 2; the Wet Season 1
-  is the extinguish bare (dead weight while nothing burns — that is
-  the price of the answer); the Salt-Rain Squall 2 pairs the douse with
-  a ward of 2.
+  is the cleanse bare (dead weight while the city is clean — that is
+  the price of the answer); the Salt-Rain Squall 2 pairs the cleanse
+  with a ward of 2.
 - **The Fire-Drill** 4·Use is the Burning Glass's sister (Use: deal 1):
   once a day, half the time — a relic is Neutral, any mana pays.
 
@@ -52,8 +52,8 @@ preview rebuilds then too (it needs every face in the repo). Set
 | `56dce708-1a2d-4636-b05c-a4825311a3f1` | The Scorch Line | Empire · Creature — Marshal | 4 · 2/4 | uncommon | `Burn.` |
 | `4fac4918-bf94-46e3-b479-cfab546d0506` | The Canebrake Fire | Red Banner · Spell | 2 | common | `Half the time, the enemy city catches fire.` |
 | `54a95224-27a6-44c8-81ae-4bff01b4d504` | Ember of the Old Gods | Dark Legion · Spell | 4 | uncommon | `Half the time, the enemy city catches fire. / Deal 2 damage to the enemy castle.` |
-| `230d87d3-fb01-4c55-82ad-9e4f5324a40c` | The Wet Season | Gaian · Spell | 1 | common | `Extinguish your city's fires.` |
-| `4e80f019-b561-4daa-8b17-f6ad2e3ae17e` | The Salt-Rain Squall | House of Nobles · Spell | 2 | common | `Extinguish your city's fires. / Your castle takes 2 less damage today.` |
+| `230d87d3-fb01-4c55-82ad-9e4f5324a40c` | The Wet Season | Gaian · Spell | 1 | common | `Cleanse your city.` |
+| `4e80f019-b561-4daa-8b17-f6ad2e3ae17e` | The Salt-Rain Squall | House of Nobles · Spell | 2 | common | `Cleanse your city. / Your castle takes 2 less damage today.` |
 | `23527888-c5a9-4610-b28e-6b8eeae90a21` | The Fire-Drill | Empire · Relic | 4 | uncommon | `Use: Half the time, the enemy city catches fire.` |
 
 ## The brief — batch twelve, as drafted
