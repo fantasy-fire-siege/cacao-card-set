@@ -2754,7 +2754,7 @@
     "loyalty": 1,
     "attack": "5",
     "defense": "5",
-    "ruleText": "Bodyguard.",
+    "ruleText": "Bodyguard, overrun.",
     "flavorText": "The first cob of every harvest is hers. The whole plain is safer for it.",
     "artist": "",
     "artworkLicensor": ""
@@ -2796,7 +2796,7 @@
     "loyalty": 1,
     "attack": "4",
     "defense": "4",
-    "ruleText": "Infiltrate.",
+    "ruleText": "Infiltrate.\nBreach: Put a +1/+1 counter on me.",
     "flavorText": "One green stone, and the grove keeps the rest.",
     "artist": "",
     "artworkLicensor": ""
@@ -2817,7 +2817,7 @@
     "loyalty": 1,
     "attack": "4",
     "defense": "4",
-    "ruleText": "Standoff.",
+    "ruleText": "Standoff, unstoppable.",
     "flavorText": "The lagoon takes the pods and gives the water back sweet.",
     "artist": "",
     "artworkLicensor": ""
