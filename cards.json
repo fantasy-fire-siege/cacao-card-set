@@ -2802,27 +2802,6 @@
     "artworkLicensor": ""
   },
   {
-    "guid": "a3d54439-2a25-44eb-a56b-78161af64cac",
-    "name": "The Blue Frigatebird of the Cove",
-    "faction": "houseOfNobles",
-    "type": "Creature",
-    "typeLine": "Creature — Privateer Spirit",
-    "subType": "Privateer",
-    "subTypes": [
-      "Privateer",
-      "Spirit"
-    ],
-    "cost": 5,
-    "rarity": "uncommon",
-    "loyalty": 1,
-    "attack": "3",
-    "defense": "3",
-    "ruleText": "Flying.",
-    "flavorText": "The masts stay bare so the sky stays friendly.",
-    "artist": "",
-    "artworkLicensor": ""
-  },
-  {
     "guid": "d155a9c3-9f7b-40da-b444-926ae8722c82",
     "name": "The Blue Deity of the Cove",
     "faction": "houseOfNobles",
