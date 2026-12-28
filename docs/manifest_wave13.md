@@ -1,0 +1,73 @@
+# Cacao — wave thirteen: the manifest (the fire)
+
+Ten cards, ZERO rares: five BURN-BEARERS, one per faction, one plain
+line — the game's newest evergreen rides its first wave (card-script.md
+0.96) — and five FIRE CARDS: two burn spells, two extinguishes, one
+drill. BURN — "Each time I hit the castle, half the time the city
+catches fire — a burning city takes 1 damage at each dusk." — the
+script's first printed CHANCE, and the roll is the seed's hash: the
+same week replays the same fire. Fire is a state, not a stack; the
+burning city eats 1 at each dusk's end, after the heals and the
+rebuild, and nothing that answers an attack answers it — the fire is
+inside the walls. THE FIREPROOF TRAIT lands in the same wave:
+`This city can't burn.` on all six blue and red cities — the Cove, the
+Market, the Council of the Free Flag, the Quiet Anchorage, the Council
+of the Talking Grass and the Signal Fires keep their lines and gain the
+immunity (card-script.md 0.96: the trait sits beside the one bonus; a
+suppress opens the window for its day). Half the wave's own market
+cannot burn what it sells — the set reads both sides of the torch.
+
+## The wave's shape
+
+- **The bearers** price mid (card-design.md "BURN prices the CHANCE"):
+  the Runner 2·2/1 common carries the keyword into the swarm slot; the
+  Smoke Dancer 3·1/3, the Cane-Fire Keeper 3·2/2, the Torch Galleon
+  4·3/3 and the Scorch Line 4·2/4 hold the uncommon bands.
+- **The spells** — the Canebrake Fire 2 is the pure chance; Ember of
+  the Old Gods 4 rides the fire on a certain ram of 2; the Wet Season 1
+  is the extinguish bare (dead weight while nothing burns — that is
+  the price of the answer); the Salt-Rain Squall 2 pairs the douse with
+  a ward of 2.
+- **The Fire-Drill** 4·Use is the Burning Glass's sister (Use: deal 1):
+  once a day, half the time — a relic is Neutral, any mana pays.
+
+## Landing
+
+Data only — the art goes out as batch twelve (the brief below; guids
+fixed at data time, all ten await their painter). `npm run check` —
+143 cards, 139 ok, 4 ok with warnings (the wave-twelve plain bodies,
+still the wave's honest design), 0 rejected — with ffs-rules 0.96
+(synced and pushed ebb52ac BEFORE the wave landed). The six traited
+cities' prints re-rendered (faces carry the trait line now); the ten
+new cards render their faces when their artwork lands, and the set
+preview rebuilds then too (it needs every face in the repo). Set
+0.14.0.
+
+| guid | Card | Faction · type | Cost · body | Rarity | Rules text |
+|---|---|---|---|---|---|
+| `6b43e35f-5b6f-4804-aeec-2c9aaa471c08` | Fire-Drive Runner | Red Banner · Creature — Raider | 2 · 2/1 | common | `Burn.` |
+| `28394db8-2d92-430c-ab9e-00d948914a58` | The Smoke Dancer | Dark Legion · Creature — Ancestor | 3 · 1/3 | uncommon | `Burn.` |
+| `3a7cd476-092f-40a4-8873-b377773f797e` | Cane-Fire Keeper | Gaian · Creature — Greenwalker | 3 · 2/2 | uncommon | `Burn.` |
+| `62598a57-4713-4d1e-a6c8-d0bbaaa3a723` | The Torch Galleon | House of Nobles · Creature — Privateer | 4 · 3/3 | uncommon | `Burn.` |
+| `56dce708-1a2d-4636-b05c-a4825311a3f1` | The Scorch Line | Empire · Creature — Marshal | 4 · 2/4 | uncommon | `Burn.` |
+| `4fac4918-bf94-46e3-b479-cfab546d0506` | The Canebrake Fire | Red Banner · Spell | 2 | common | `Half the time, the enemy city catches fire.` |
+| `54a95224-27a6-44c8-81ae-4bff01b4d504` | Ember of the Old Gods | Dark Legion · Spell | 4 | uncommon | `Half the time, the enemy city catches fire. / Deal 2 damage to the enemy castle.` |
+| `230d87d3-fb01-4c55-82ad-9e4f5324a40c` | The Wet Season | Gaian · Spell | 1 | common | `Extinguish your city's fires.` |
+| `4e80f019-b561-4daa-8b17-f6ad2e3ae17e` | The Salt-Rain Squall | House of Nobles · Spell | 2 | common | `Extinguish your city's fires. / Your castle takes 2 less damage today.` |
+| `23527888-c5a9-4610-b28e-6b8eeae90a21` | The Fire-Drill | Empire · Relic | 4 | uncommon | `Use: Half the time, the enemy city catches fire.` |
+
+## The brief — batch twelve, as drafted
+
+```text
+Cacao — the New World | Batch 12: the fire wave (10 cards, guids provided)
+Factions: Red Banner=Raider, Dark Legion=Ancestor, Gaian=Greenwalker, House of Nobles=Privateer, Empire=Marshal
+Theme: five burn-bearers (a fire-drive runner, a smoke dancer, a cane-fire
+keeper, a torch galleon, a scorched-earth column) and five fire cards
+(canebrake fire, an offering's ember, the wet season's first rain, a
+salt-rain squall, a fire-drill)
+Style: painterly fantasy card art, classical historical illustration, muted earth tones, warm light
+New in this batch's prompts: material-culture guard line in the style header
+(Mesoamerican / Caribbean-colonial / American-frontier only; no European dress
+or armour, no Asian architecture, no religious iconography, no steel plate)
+Format: 800x600 opaque WEBP, filename = guid
+```

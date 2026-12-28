@@ -225,6 +225,27 @@ Moonshine Ring's 921 and Workshop Hand's 963: the pilot spends
 bodies freely, a human values them — 8.1's judgement over the
 number). Watch in play, tune when play says so.
 
+## Wave thirteen — the fire
+
+Ten cards (batch twelve pending), zero rares: five BURN-BEARERS, one
+per faction — Fire-Drive Runner (Red Banner, 2, 2/1), the Smoke Dancer
+(Dark Legion, 3, 1/3), Cane-Fire Keeper (Gaian, 3, 2/2), the Torch
+Galleon (House of Nobles, 4, 3/3) and the Scorch Line (Empire, 4, 2/4)
+— and five FIRE CARDS: the Canebrake Fire (Red Banner, 2, the pure
+chance), Ember of the Old Gods (Dark Legion, 4, the chance on a ram of
+2), the Wet Season (Gaian, 1) and the Salt-Rain Squall (House of
+Nobles, 2, the douse with a ward of 2) — the set's first
+extinguishes — and the Fire-Drill (Neutral relic, 4, `Use:` once a
+day). BURN is the game's newest evergreen and its first printed
+CHANCE (card-script.md 0.96): the roll is the seed's hash, the fire is
+a state, and the burning city eats 1 at each dusk's end. The six blue
+and red cities take the FIREPROOF trait beside their lines — `This
+city can't burn.` — the Cove, the Market, the Council of the Free
+Flag, the Quiet Anchorage, the Council of the Talking Grass and the
+Signal Fires (a suppress opens the window for its day). The art goes
+out as batch twelve; the landing record and the brief are
+[`docs/manifest_wave13.md`](docs/manifest_wave13.md).
+
 ## What a set is
 
 | Path | What it holds |
