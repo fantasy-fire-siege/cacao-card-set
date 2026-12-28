@@ -8,17 +8,16 @@ each is its faction's tribe (a RAIDER SPIRIT counts for the chief and
 the muster), one simple line, all uncommon — a big animal is an
 uncommon body, however big (card-design.md 7.2).
 
-- **The Bear Mother of the Plains** — Red Banner, 5 · 3/4, `Bodyguard.`
+- **The Bear Mother of the Plains** — Red Banner, 5 · 3/5, `Bodyguard.`
   — the mother stands over her band (the first cob of the harvest is
   hers).
-- **The Black Hound of the Sunken Court** — Dark Legion, 6 · 3/4,
+- **The Black Hound of the Sunken Court** — Dark Legion, 6 · 4/4,
   `Mourn.` — the court's own evergreen: the hound fattens on grief, and
   the wave-twelve outlets' burials feed it.
-- **The Green Jaguar of the Grove** — Gaian, 5 · 3/3, `Infiltrate.` —
+- **The Green Jaguar of the Grove** — Gaian, 5 · 3/4, `Infiltrate.` —
   the mist-woven elder forester; no wall holds it.
-- **The Blue Deity of the Cove** — House of Nobles, 6 · 4/4, PLAIN —
-  the colossal lagoon deity (the second honest plain body beside the
-  Old Bull).
+- **The Blue Deity of the Cove** — House of Nobles, 6 · 4/4, `Standoff.`
+  — the colossal lagoon deity stares down every dawn.
 
 The patron art's honest ceiling: green landed fully mist-woven, blue's
 wings dissolve to sea-fog, red and black keep the ember light within
@@ -38,7 +37,7 @@ with warnings (the Old Bull and the Blue Deity, the wave's honest
 plain bodies), 0 rejected — and the prints rendered. The wave
 THIRTEEN cards still wait for their fire-wave art batch; the set
 preview rebuilds when every face is home. Set 0.15.0; the frigatebird
-withdrawn at 0.15.1.
+withdrawn at 0.15.1; the patrons de-tribalised and pushed at 0.15.2.
 
 | guid | Card | Faction · type | Cost · body | Rarity | Rules text |
 |---|---|---|---|---|---|
