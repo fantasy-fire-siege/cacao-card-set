@@ -2661,7 +2661,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Half the time, the enemy city catches fire.",
+    "ruleText": "The enemy city catches fire — 50% chance of inflicting the burning condition.",
     "flavorText": "One spark, dry stalks, and the whole plain is a lamp.",
     "artist": "",
     "artworkLicensor": ""
@@ -2679,7 +2679,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Half the time, the enemy city catches fire.\nDeal 2 damage to the enemy castle.",
+    "ruleText": "The enemy city catches fire — 50% chance of inflicting the burning condition.\nDeal 2 damage to the enemy castle.",
     "flavorText": "The gods took the smoke and left the fire.",
     "artist": "",
     "artworkLicensor": ""
@@ -2733,7 +2733,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Use: Half the time, the enemy city catches fire.",
+    "ruleText": "Use: The enemy city catches fire — 50% chance of inflicting the burning condition.",
     "flavorText": "Stick, cord, and patience: the oldest law of light.",
     "artist": "",
     "artworkLicensor": ""

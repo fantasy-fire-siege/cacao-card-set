@@ -33,7 +33,9 @@ cannot burn what it sells — the set reads both sides of the torch.
 
 ## Landing
 
-Data landed first (0.14.0); batch thirteen's artwork LANDED WITH THE
+Data landed first (0.14.0; the burn wording reads the BURNING
+CONDITION since 0.15.9 — ffs-rules 18d16f4); batch thirteen's artwork
+LANDED WITH THE
 PRINTS at 0.15.8 — five QA rounds on the generator's side (the Buddha
 effigy caught and redone as a blocky Mexica idol; bare-breasted dancer
 redone clothed; crew silhouettes zoom-verified off the galleon; the
@@ -51,11 +53,11 @@ set preview ships complete. Set 0.14.0 → 0.15.8.
 | `3a7cd476-092f-40a4-8873-b377773f797e` | Cane-Fire Keeper | Gaian · Creature — Greenwalker | 3 · 2/2 | uncommon | `Burn.` |
 | `62598a57-4713-4d1e-a6c8-d0bbaaa3a723` | The Torch Galleon | House of Nobles · Creature — Privateer | 4 · 3/3 | uncommon | `Burn.` |
 | `56dce708-1a2d-4636-b05c-a4825311a3f1` | The Scorch Line | Empire · Creature — Marshal | 4 · 2/4 | uncommon | `Burn.` |
-| `4fac4918-bf94-46e3-b479-cfab546d0506` | The Canebrake Fire | Red Banner · Spell | 2 | common | `Half the time, the enemy city catches fire.` |
-| `54a95224-27a6-44c8-81ae-4bff01b4d504` | Ember of the Old Gods | Dark Legion · Spell | 4 | uncommon | `Half the time, the enemy city catches fire. / Deal 2 damage to the enemy castle.` |
+| `4fac4918-bf94-46e3-b479-cfab546d0506` | The Canebrake Fire | Red Banner · Spell | 2 | common | `The enemy city catches fire — 50% chance of inflicting the burning condition.` |
+| `54a95224-27a6-44c8-81ae-4bff01b4d504` | Ember of the Old Gods | Dark Legion · Spell | 4 | uncommon | `The enemy city catches fire — 50% chance of inflicting the burning condition. / Deal 2 damage to the enemy castle.` |
 | `230d87d3-fb01-4c55-82ad-9e4f5324a40c` | The Wet Season | Gaian · Spell | 1 | common | `Cleanse your city.` |
 | `4e80f019-b561-4daa-8b17-f6ad2e3ae17e` | The Salt-Rain Squall | House of Nobles · Spell | 2 | common | `Cleanse your city. / Your castle takes 2 less damage today.` |
-| `23527888-c5a9-4610-b28e-6b8eeae90a21` | The Fire-Drill | Empire · Relic | 4 | uncommon | `Use: Half the time, the enemy city catches fire.` |
+| `23527888-c5a9-4610-b28e-6b8eeae90a21` | The Fire-Drill | Empire · Relic | 4 | uncommon | `Use: The enemy city catches fire — 50% chance of inflicting the burning condition.` |
 
 ## The brief — batch thirteen, as sent
 

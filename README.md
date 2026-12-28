@@ -231,7 +231,9 @@ per faction — Fire-Drive Runner (Red Banner, 2, 2/1), the Smoke Dancer
 (Dark Legion, 3, 1/3), Cane-Fire Keeper (Gaian, 3, 2/2), the Torch
 Galleon (House of Nobles, 4, 3/3) and the Scorch Line (Empire, 4, 2/4)
 — and five FIRE CARDS: the Canebrake Fire (Red Banner, 2, the pure
-chance), Ember of the Old Gods (Dark Legion, 4, the chance on a ram of
+chance — the enemy city catches fire, 50% chance of inflicting the
+burning condition), Ember of the Old Gods (Dark Legion, 4, the chance
+on a ram of
 2), the Wet Season (Gaian, 1) and the Salt-Rain Squall (House of
 Nobles, 2, the cleanse with a ward of 2) — the set's first CLEANSes —
 and the Fire-Drill (Neutral relic, 4, `Use:` once a day). BURN is the game's newest evergreen and its first printed
