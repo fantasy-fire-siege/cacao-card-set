@@ -219,7 +219,8 @@ the outlets' burials feed it, and what kills it hits back), the Green
 Jaguar of the Grove (Gaian, 5, 4/4, infiltrate and a breach counter)
 and the Blue Deity of the Cove (House of Nobles, 6, 4/4, standoff and
 unstoppable: the lagoon takes the pods and gives the water back
-sweet). All uncommon (a big animal is an uncommon body, however big).
+sweet). All rare — the crowning spirits of their factions (7.2's
+uncommon-body rule bent knowingly).
 
 ## Wave thirteen — the fire
 
