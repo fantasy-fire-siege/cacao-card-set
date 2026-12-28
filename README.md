@@ -213,7 +213,17 @@ and the Requisition (Empire, 1, +2 relic mana). The deaths are real:
 `Fallen:` fires, mourn feeds, afterlife loops pay daily, and the
 token mills become engines. The power table runs before the batch
 closes (card-design.md 8.5). The landing record and the art brief
-are [`docs/manifest_wave12.md`](docs/manifest_wave12.md).
+are [`docs/manifest_wave12.md`](docs/manifest_wave12.md). **The
+power table ran (2026-12-28, 1056 cards) and the wave closes as
+designed**: the Old Bull lands on the White Buffalo's row (608 vs
+609 — the uncommon twin, 7.2's rule made visible), the 6-costs sit
+in the Warden/Lord territory the auto-pilot cannot ramp into (the
+known blind spot, 8.1), the Offering at the Stair is mid (507), and
+the three mana outlets measure hot only against the sim's own
+fast-mana family (the Requisition 166, the Feast 211 — beside
+Moonshine Ring's 921 and Workshop Hand's 963: the pilot spends
+bodies freely, a human values them — 8.1's judgement over the
+number). Watch in play, tune when play says so.
 
 ## What a set is
 

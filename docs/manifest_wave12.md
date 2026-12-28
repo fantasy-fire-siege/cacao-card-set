@@ -173,3 +173,28 @@ away from a stockade gate, leading one tied goat by a rope, dust and
 heat shimmer, utterly official.
 Save as b681415c-422f-4ecb-beed-81d75913cc27.webp
 ```
+
+## The power table (2026-12-28) — the wave closes as designed
+
+Ran per card-design.md 8.5 (three mana outlets in one wave — the
+granary shape). Verdict, per row:
+
+- **The Old Bull of the Tall Grass** lands on the White Buffalo's
+  row (rank 608 vs 609, power 5.42 vs 5.41) — 7.2's "a big animal is
+  an uncommon body however big" made visible: same body, scarcity
+  sets the rarity.
+- **The 6-costs** (Bone Standard, Ceiba, Old One) measure near zero
+  (ranks 797/878/873, castRate 0.12–0.15) — Mossbound Warden and the
+  Lord of One Dark House territory: the auto-pilot never ramps, the
+  known blind spot (8.1), and ramp players are who 6-drops are for.
+- **The Offering at the Stair** is mid (507, 6.79) — the hot-worry
+  was unfounded: 2 damage per body, once a day, is honest.
+- **The mana outlets measure hot only against the sim's own
+  fast-mana family**: the Requisition (166, 13.44) and the Feast
+  (211, 12.59) sit beside Moonshine Ring (921, 0) and Workshop Hand
+  (963, 0) — the pilot undervalues its own bodies and spends them
+  freely, a human pays the real price. 8.1: believe the judgement.
+  Walk the Plank is mid (424). Watch all three in league play; tune
+  when play says so, not when the table does.
+- **Cargo of the Deep** rose 101 → 94 — the token mill gained its
+  payoffs, the loop the wave was built for.
