@@ -4,9 +4,10 @@ Four cards — the SPIRIT PATRONS and the restored water deity — and for
 once the artwork LANDED WITH THE CARDS (batch twelve, five rounds of
 spectral rework). Each patron is a giant spirit animal meeting its
 people in its own homeland while they offer up a single held object;
-each is its faction's tribe (a RAIDER SPIRIT counts for the chief and
-the muster), one simple line, all uncommon — a big animal is an
-uncommon body, however big (card-design.md 7.2).
+each is a PATRON SPIRIT — no faction tribal type, none of the
+chief-and-muster counting (the user call, 0.15.2) — one simple line,
+all uncommon, the bodies pushed to the band's top (a big animal is an
+uncommon body, however big — card-design.md 7.2).
 
 - **The Bear Mother of the Plains** — Red Banner, 5 · 3/5, `Bodyguard.`
   — the mother stands over her band (the first cob of the harvest is

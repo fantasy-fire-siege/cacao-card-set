@@ -233,14 +233,15 @@ stay creatures. See the wave manifest's re-speccing note.
 ## Wave fourteen — the spirit patrons
 
 Four cards (batch twelve — the artwork landed WITH the cards): the
-SPIRIT PATRONS, each its faction's tribe (a Raider Spirit counts for
-the muster) with one simple line — the Bear Mother of the Plains (Red
-Banner, 5, 3/4, bodyguard), the Black Hound of the Sunken Court (Dark
-Legion, 6, 3/4, mourn — the outlets' burials feed it) and the Green
-Jaguar of the Grove (Gaian, 5, 3/3, infiltrate) — plus the restored
-Blue Deity of the Cove (House of Nobles, 6, 4/4, plain: the lagoon
-takes the pods and gives the water back sweet). All uncommon (a big
-animal is an uncommon body, however big). The landing record
+PATRON SPIRITS — no faction tribal type, none of the chief-and-muster
+counting — one simple line each and the bodies pushed to the band's
+top: the Bear Mother of the Plains (Red Banner, 5, 3/5, bodyguard),
+the Black Hound of the Sunken Court (Dark Legion, 6, 4/4, mourn — the
+outlets' burials feed it), the Green Jaguar of the Grove (Gaian, 5,
+3/4, infiltrate) and the Blue Deity of the Cove (House of Nobles, 6,
+4/4, standoff: the lagoon takes the pods and gives the water back
+sweet). All uncommon (a big animal is an uncommon body, however big).
+The landing record
 is [`docs/manifest_wave14.md`](docs/manifest_wave14.md).
 
 ## Wave thirteen — the fire
