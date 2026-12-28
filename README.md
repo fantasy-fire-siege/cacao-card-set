@@ -214,7 +214,7 @@ Four cards (batch twelve — the artwork landed WITH the cards): the
 PATRON SPIRITS — no faction tribal type, none of the chief-and-muster
 counting — one simple line each and the bodies pushed to the band's
 top: the Bear Mother of the Plains (Red Banner, 5, 5/5, bodyguard),
-the Black Hound of the Sunken Court (Dark Legion, 6, 4/4, mourn and
+the Death Lord of the Marigold Court (Dark Legion, 6, 4/4, mourn and
 deadly — the outlets' burials feed it, and what kills it hits back),
 the Green Jaguar of the Grove (Gaian, 5, 4/4, infiltrate) and the
 Blue Deity of the Cove (House of Nobles, 6,

@@ -12,10 +12,13 @@ uncommon body, however big — card-design.md 7.2).
 - **The Bear Mother of the Plains** — Red Banner, 5 · 5/5, `Bodyguard.`
   — the mother stands over her band (the first cob of the harvest is
   hers).
-- **The Black Hound of the Sunken Court** — Dark Legion, 6 · 4/4,
-  `Mourn, deadly.` — the court's own evergreen: the hound fattens on
+- **The Death Lord of the Marigold Court** — Dark Legion, 6 · 4/4,
+  `Mourn, deadly.` — the court's own evergreen: the lord fattens on
   grief, the outlets' burials feed it, and what kills it hits the
-  castle on the way down.
+  castle on the way down. (Renamed at 0.15.5 — the user's chosen take
+  is a SEATED DEATH LORD on its throne, feather crown, jade and
+  marigolds, four kneeling worshippers — not a hound; the name reads
+  the art now.)
 - **The Green Jaguar of the Grove** — Gaian, 5 · 4/4, `Infiltrate.` —
   the mist-woven elder forester; no wall holds it.
 - **The Blue Deity of the Cove** — House of Nobles, 6 · 4/4, `Standoff.`
@@ -46,6 +49,6 @@ the bodies at the user's numbers and the hound's deadly added at
 | guid | Card | Faction · type | Cost · body | Rarity | Rules text |
 |---|---|---|---|---|---|
 | `bbb08724-1679-4e8e-9aa9-b33180049ce3` | The Bear Mother of the Plains | Red Banner · Creature — Patron Spirit | 5 · 5/5 | uncommon | `Bodyguard.` |
-| `20089a6a-7193-4a3c-8b84-b03b0032181d` | The Black Hound of the Sunken Court | Dark Legion · Creature — Patron Spirit | 6 · 4/4 | uncommon | `Mourn, deadly.` |
+| `20089a6a-7193-4a3c-8b84-b03b0032181d` | The Death Lord of the Marigold Court | Dark Legion · Creature — Patron Spirit | 6 · 4/4 | uncommon | `Mourn, deadly.` |
 | `fc2b884e-9f4e-4324-9a7b-c065da165b9c` | The Green Jaguar of the Grove | Gaian · Creature — Patron Spirit | 5 · 4/4 | uncommon | `Infiltrate.` |
 | `d155a9c3-9f7b-40da-b444-926ae8722c82` | The Blue Deity of the Cove | House of Nobles · Creature — Patron Spirit | 6 · 4/4 | uncommon | `Standoff.` |

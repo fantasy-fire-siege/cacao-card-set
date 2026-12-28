@@ -2761,7 +2761,7 @@
   },
   {
     "guid": "20089a6a-7193-4a3c-8b84-b03b0032181d",
-    "name": "The Black Hound of the Sunken Court",
+    "name": "The Death Lord of the Marigold Court",
     "faction": "darkLegion",
     "type": "Creature",
     "typeLine": "Creature — Patron Spirit",
@@ -2776,7 +2776,7 @@
     "attack": "4",
     "defense": "4",
     "ruleText": "Mourn, deadly.",
-    "flavorText": "Three lanterns came up the causeway, and the court counted them kin.",
+    "flavorText": "The court kneels every dusk, and the lord counts its kin.",
     "artist": "",
     "artworkLicensor": ""
   },
