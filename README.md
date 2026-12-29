@@ -274,6 +274,15 @@ factions keep their canon characters (only the dress changes), rares
 stay scarce, and every artwork is credited (`artist` and
 `artworkLicensor` in cards.json).
 
+## The special drop — the anime Conquerors
+
+Five special versions ride beside the waves: the five Conquerors of
+wave one wearing anime art — the same cards (identical play data, held
+identical by the loader), printed full-art, tagged `anime`, and
+obtainable only outside the draft pools. They release into the game's
+feed one a day. [`docs/manifest_special.md`](docs/manifest_special.md)
+carries the drop's manifest: the mapping, the treatment and the brief.
+
 ## Play it in the game
 
 Add this repository to the game's `sets.json` and run `pnpm

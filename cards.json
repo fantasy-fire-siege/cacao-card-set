@@ -2821,5 +2821,135 @@
     "flavorText": "The lagoon takes the pods and gives the water back sweet.",
     "artist": "",
     "artworkLicensor": ""
+  },
+  {
+    "guid": "c0486945-7728-4eae-b2dc-27b01e0427a6",
+    "name": "War Drum, Tiponi",
+    "faction": "redBanner",
+    "type": "Creature",
+    "typeLine": "Creature — Conqueror",
+    "subType": "Conqueror",
+    "subTypes": [
+      "Conqueror"
+    ],
+    "cost": 3,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "2",
+    "defense": "2",
+    "ruleText": "Swarm, infiltrate.\nBreach: Put a +1/+1 counter on me.",
+    "flavorText": "She does not count her warriors. The drums do it for her.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "5697fccd-dabd-417f-8777-f0ba0dfd2863",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "b508813e-d434-4dd3-9c25-37a74c0ce508",
+    "name": "Falling Eagle, Shadow",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature — Conqueror",
+    "subType": "Conqueror",
+    "subTypes": [
+      "Conqueror"
+    ],
+    "cost": 4,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Afterlife.\nMourn.",
+    "flavorText": "They built their city on his lake. The lake still answers.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "149e8543-5e9b-48fe-91d9-30dd7924900b",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "b36860d0-cb93-44ec-ad4e-a6782019b417",
+    "name": "Jade Collar, Beast",
+    "faction": "gaian",
+    "type": "Creature",
+    "typeLine": "Creature — Conqueror",
+    "subType": "Conqueror",
+    "subTypes": [
+      "Conqueror"
+    ],
+    "cost": 4,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Tide.\nArrival: Your host gets +1/+1 today.",
+    "flavorText": "The stone cities sleep under the green. The green is not asleep.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "47a3a512-a678-407c-bd38-804287f45dae",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "86c1bb55-9bdd-4a42-b5ee-1d15ccc38230",
+    "name": "No Flag, Red",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature — Conqueror",
+    "subType": "Conqueror",
+    "subTypes": [
+      "Conqueror"
+    ],
+    "cost": 3,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "2",
+    "defense": "2",
+    "ruleText": "Plunder.\nOnce: Deal 3 damage to the enemy castle.",
+    "flavorText": "No flag flies over his deck but his own, and every port has paid for it.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "82350690-c475-4d06-92b0-7fb93e82b385",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "69c8a644-b6bb-4386-ad45-d9acb1cc7200",
+    "name": "Shooting Star, White",
+    "faction": "empire",
+    "type": "Creature",
+    "typeLine": "Creature — Conqueror",
+    "subType": "Conqueror",
+    "subTypes": [
+      "Conqueror"
+    ],
+    "cost": 4,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Bodyguard.\nStandoff.",
+    "flavorText": "Where her warrant is nailed, the town is already quiet.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "ab3fe4b8-0695-46fb-af4c-aa87f026ff8d",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
   }
 ]

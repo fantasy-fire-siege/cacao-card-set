@@ -1,6 +1,6 @@
 # Every card of Cacao
 
-147 cards, in faction and type order. The name links the card's printed
+152 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -14,6 +14,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Riders of the Long Circuit](print/cacao/ba4847ad-3e6f-4f99-94e5-9263cd02085b.webp) | The Empire | Creature — Marshal | 3 | 2/2 | common |
 | [Scout of the Two Banners](print/cacao/acd6ae32-3229-4359-9e17-e14d96c92537.webp) | The Empire | Creature — Marshal Raider | 2 | 1/2 | common |
 | [Shooting Star, White](print/cacao/ab3fe4b8-0695-46fb-af4c-aa87f026ff8d.webp) | The Empire | Creature — Conqueror | 4 | 3/3 | rare |
+| [Shooting Star, White](print/cacao/69c8a644-b6bb-4386-ad45-d9acb1cc7200.webp) | The Empire | Creature — Conqueror | 4 | 3/3 | rare |
 | [The Brass Hawk](print/cacao/7c0f8e59-b809-4130-910c-2e730edcacd4.webp) | The Empire | Creature — Marshal Beast | 5 | 3/3 | uncommon |
 | [The Circuit Judge](print/cacao/6a4aaa97-b478-48ab-985b-b504bd1bab77.webp) | The Empire | Creature — Marshal | 4 | 2/3 | uncommon |
 | [The Marshal's Major](print/cacao/77f7cddf-d211-4ac9-b047-0896cbb6a6e6.webp) | The Empire | Creature — Marshal | 3 | 2/2 | uncommon |
@@ -48,6 +49,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Thunderbird of the Open Sky](print/cacao/f5d2e85c-5031-4dd5-9188-6eb4070cf5a3.webp) | Red Banner | Creature — Raider Spirit | 3 | 2/2 | uncommon |
 | [Twin-Rattle Dancer](print/cacao/2f9424cd-b5e0-451b-a2d9-be61c171aac2.webp) | Red Banner | Creature — Raider | 2 | 1/2 | common |
 | [War Drum, Tiponi](print/cacao/5697fccd-dabd-417f-8777-f0ba0dfd2863.webp) | Red Banner | Creature — Conqueror | 3 | 2/2 | rare |
+| [War Drum, Tiponi](print/cacao/c0486945-7728-4eae-b2dc-27b01e0427a6.webp) | Red Banner | Creature — Conqueror | 3 | 2/2 | rare |
 | [War-Chief of the Plains](print/cacao/15a53b09-d110-418e-b661-d9f0960a8bd0.webp) | Red Banner | Creature — Raider | 3 | 2/2 | uncommon |
 | [White Buffalo of the Winter Grass](print/cacao/e57046d5-73d6-470e-81d1-a9c1b102ea62.webp) | Red Banner | Creature — Raider Beast | 5 | 3/4 | rare |
 | [Stakes in the Ground](print/cacao/1426c822-5c3e-4146-a17d-409657099184.webp) | Red Banner | Spell | 2 | — | common |
@@ -68,6 +70,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Elder of the Ceiba Grove](print/cacao/9afd46e6-33e1-465c-8bb0-8a3b1ff07b69.webp) | Gaian | Creature — Greenwalker Spirit | 4 | 2/3 | uncommon |
 | [Hummingbird Shaman](print/cacao/17cab1fe-3ae5-4e56-8fe5-e04baeb683a2.webp) | Gaian | Creature — Greenwalker | 1 | 1/1 | common |
 | [Jade Collar, Beast](print/cacao/47a3a512-a678-407c-bd38-804287f45dae.webp) | Gaian | Creature — Conqueror | 4 | 3/3 | rare |
+| [Jade Collar, Beast](print/cacao/b36860d0-cb93-44ec-ad4e-a6782019b417.webp) | Gaian | Creature — Conqueror | 4 | 3/3 | rare |
 | [Jade-Plumed Quetzal](print/cacao/ff1dd114-7d16-4bfd-8f12-512ac5812cd1.webp) | Gaian | Creature — Greenwalker Beast | 1 | 1/1 | common |
 | [Masked Lord of the Green Court](print/cacao/22d9cd42-2ea0-4f55-b3de-229670a3b372.webp) | Gaian | Creature — Greenwalker | 3 | 2/2 | common |
 | [Mossbound Warden](print/cacao/254eb516-455c-417f-9295-88dad89cd955.webp) | Gaian | Creature — Greenwalker Beast | 6 | 1/7 | rare |
@@ -98,6 +101,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Captain of the Free Flag](print/cacao/627e2868-2c14-4372-8d2f-bdd31634f4a4.webp) | House of Nobles | Creature — Privateer | 3 | 2/2 | uncommon |
 | [First Trade on the Sandbar](print/cacao/dbbc361e-14fe-4f42-906a-2cdff3f9cacc.webp) | House of Nobles | Creature — Privateer | 3 | 2/2 | uncommon |
 | [No Flag, Red](print/cacao/82350690-c475-4d06-92b0-7fb93e82b385.webp) | House of Nobles | Creature — Conqueror | 3 | 2/2 | rare |
+| [No Flag, Red](print/cacao/86c1bb55-9bdd-4a42-b5ee-1d15ccc38230.webp) | House of Nobles | Creature — Conqueror | 3 | 2/2 | rare |
 | [Rigging Runner](print/cacao/85aeba0d-237a-486d-8bca-1921d0f7c7ec.webp) | House of Nobles | Creature — Privateer | 1 | 1/1 | common |
 | [Salt-Tattooed Coast-Brother](print/cacao/732bcb1a-d182-413c-8d60-9c28e91ce7c4.webp) | House of Nobles | Creature — Privateer | 3 | 2/2 | common |
 | [The Blue Deity of the Cove](print/cacao/d155a9c3-9f7b-40da-b444-926ae8722c82.webp) | House of Nobles | Creature — Patron Spirit | 6 | 4/4 | rare |
@@ -124,6 +128,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Eagle and Jaguar Knights of the Lake Court](print/cacao/40a10da9-dc12-4d77-bef8-5c2b3fe1d05c.webp) | Dark Legion | Creature — Ancestor | 4 | 3/3 | uncommon |
 | [Eagle Dancer Descending](print/cacao/0db834fe-3d7b-4219-b605-3b8ca20117a1.webp) | Dark Legion | Creature — Ancestor | 2 | 2/1 | common |
 | [Falling Eagle, Shadow](print/cacao/149e8543-5e9b-48fe-91d9-30dd7924900b.webp) | Dark Legion | Creature — Conqueror | 4 | 3/3 | rare |
+| [Falling Eagle, Shadow](print/cacao/b508813e-d434-4dd3-9c25-37a74c0ce508.webp) | Dark Legion | Creature — Conqueror | 4 | 3/3 | rare |
 | [Marigold Ember-Mouse](print/cacao/578676ad-1650-4f63-847d-2a221dfbaa12.webp) | Dark Legion | Creature — Ancestor Beast | 1 | 1/1 | common |
 | [Marigold Ferry](print/cacao/a7b3bdea-c544-4838-af3b-a265fdaeb7ed.webp) | Dark Legion | Creature — Ancestor Spirit | 4 | 2/3 | rare |
 | [Marigold Petal Wraith](print/cacao/908732e8-ffee-415c-ab42-997654fb84df.webp) | Dark Legion | Creature — Ancestor Spirit | 2 | 1/2 | common |
