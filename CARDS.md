@@ -1,6 +1,6 @@
 # Every card of Cacao
 
-152 cards, in faction and type order. The name links the card's printed
+154 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -77,6 +77,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Orchid Tree-Frog](print/cacao/59eb7ae2-aa73-4bda-92e5-9d1b1d257495.webp) | Gaian | Creature — Greenwalker Beast | 1 | 1/1 | common |
 | [Rootmother of the Grove](print/cacao/2e0b0400-ba35-4e73-b0b2-8a9e60cffd67.webp) | Gaian | Creature — Greenwalker | 3 | 2/2 | uncommon |
 | [The Feathered Serpent](print/cacao/959253ac-936b-4efa-b886-0b8d10f8a8d6.webp) | Gaian | Creature — Greenwalker Spirit | 5 | 4/4 | rare |
+| [The Feathered Serpent](print/cacao/c8a643cb-8d26-4173-a5ff-b76082e20f9d.webp) | Gaian | Creature — Greenwalker Spirit | 5 | 4/4 | rare |
 | [The Green Jaguar of the Grove](print/cacao/fc2b884e-9f4e-4324-9a7b-c065da165b9c.webp) | Gaian | Creature — Patron Spirit | 5 | 4/4 | rare |
 | [Vine-Swing Runner](print/cacao/2a6c81e9-97f7-4289-9df4-7fd270c1048d.webp) | Gaian | Creature — Greenwalker | 2 | 2/1 | common |
 | [The Briar Mantle](print/cacao/fb15a031-ff60-4d45-b771-725726352742.webp) | Gaian | Spell | 1 | — | common |
@@ -106,6 +107,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Salt-Tattooed Coast-Brother](print/cacao/732bcb1a-d182-413c-8d60-9c28e91ce7c4.webp) | House of Nobles | Creature — Privateer | 3 | 2/2 | common |
 | [The Blue Deity of the Cove](print/cacao/d155a9c3-9f7b-40da-b444-926ae8722c82.webp) | House of Nobles | Creature — Patron Spirit | 6 | 4/4 | rare |
 | [The Oracle Macaw](print/cacao/dd856385-dd40-470d-9ac8-91660b04619c.webp) | House of Nobles | Creature — Privateer Beast | 3 | 1/3 | rare |
+| [The Oracle Macaw](print/cacao/1ceee3c8-ff0f-498d-9543-bb375ec2708a.webp) | House of Nobles | Creature — Privateer Beast | 3 | 1/3 | rare |
 | [The Prize Galleon](print/cacao/abcf4fc0-d08e-4166-b9fd-bdb74874f68a.webp) | House of Nobles | Creature — Privateer Ship | 5 | 3/4 | uncommon |
 | [The Shore Salvagers](print/cacao/9a0660b2-41bc-4e60-b89d-3ea4730a2b21.webp) | House of Nobles | Creature — Privateer Raider | 3 | 2/2 | uncommon |
 | [The Torch Galleon](print/cacao/62598a57-4713-4d1e-a6c8-d0bbaaa3a723.webp) | House of Nobles | Creature — Privateer | 4 | 3/3 | uncommon |

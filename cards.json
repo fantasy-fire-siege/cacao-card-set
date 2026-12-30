@@ -4,7 +4,7 @@
     "name": "War Drum, Tiponi",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Conqueror",
+    "typeLine": "Creature \u2014 Conqueror",
     "subType": "Conqueror",
     "subTypes": [
       "Conqueror"
@@ -24,7 +24,7 @@
     "name": "Falling Eagle, Shadow",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Conqueror",
+    "typeLine": "Creature \u2014 Conqueror",
     "subType": "Conqueror",
     "subTypes": [
       "Conqueror"
@@ -44,7 +44,7 @@
     "name": "Jade Collar, Beast",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Conqueror",
+    "typeLine": "Creature \u2014 Conqueror",
     "subType": "Conqueror",
     "subTypes": [
       "Conqueror"
@@ -64,7 +64,7 @@
     "name": "No Flag, Red",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Conqueror",
+    "typeLine": "Creature \u2014 Conqueror",
     "subType": "Conqueror",
     "subTypes": [
       "Conqueror"
@@ -84,7 +84,7 @@
     "name": "Shooting Star, White",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Conqueror",
+    "typeLine": "Creature \u2014 Conqueror",
     "subType": "Conqueror",
     "subTypes": [
       "Conqueror"
@@ -104,7 +104,7 @@
     "name": "Storm-Herd Stallion",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider Beast",
+    "typeLine": "Creature \u2014 Raider Beast",
     "subType": "Raider",
     "subTypes": [
       "Raider",
@@ -125,7 +125,7 @@
     "name": "Ember-Hawk of the Long Dusk",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider Beast",
+    "typeLine": "Creature \u2014 Raider Beast",
     "subType": "Raider",
     "subTypes": [
       "Raider",
@@ -146,7 +146,7 @@
     "name": "Obsidian Smoke-Jaguar",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor Beast",
+    "typeLine": "Creature \u2014 Ancestor Beast",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor",
@@ -167,7 +167,7 @@
     "name": "Marigold Ferry",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor Spirit",
+    "typeLine": "Creature \u2014 Ancestor Spirit",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor",
@@ -188,7 +188,7 @@
     "name": "Mossbound Warden",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker Beast",
+    "typeLine": "Creature \u2014 Greenwalker Beast",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker",
@@ -209,7 +209,7 @@
     "name": "Jade-Plumed Quetzal",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker Beast",
+    "typeLine": "Creature \u2014 Greenwalker Beast",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker",
@@ -302,7 +302,7 @@
     "name": "Thunderbird of the Open Sky",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider Spirit",
+    "typeLine": "Creature \u2014 Raider Spirit",
     "subType": "Raider",
     "subTypes": [
       "Raider",
@@ -323,7 +323,7 @@
     "name": "White Buffalo of the Winter Grass",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider Beast",
+    "typeLine": "Creature \u2014 Raider Beast",
     "subType": "Raider",
     "subTypes": [
       "Raider",
@@ -344,7 +344,7 @@
     "name": "Spear-Brothers of the Plains",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider",
+    "typeLine": "Creature \u2014 Raider",
     "subType": "Raider",
     "subTypes": [
       "Raider"
@@ -382,7 +382,7 @@
     "name": "Mirror-Priestess of Tezcatl",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor",
+    "typeLine": "Creature \u2014 Ancestor",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor"
@@ -402,7 +402,7 @@
     "name": "Marigold Petal Wraith",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor Spirit",
+    "typeLine": "Creature \u2014 Ancestor Spirit",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor",
@@ -423,7 +423,7 @@
     "name": "Eagle and Jaguar Knights of the Lake Court",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor",
+    "typeLine": "Creature \u2014 Ancestor",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor"
@@ -461,7 +461,7 @@
     "name": "Elder of the Ceiba Grove",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker Spirit",
+    "typeLine": "Creature \u2014 Greenwalker Spirit",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker",
@@ -482,7 +482,7 @@
     "name": "Hummingbird Shaman",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker",
+    "typeLine": "Creature \u2014 Greenwalker",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker"
@@ -538,7 +538,7 @@
     "name": "Brine-Wolf of the Shallows",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Privateer Beast",
+    "typeLine": "Creature \u2014 Privateer Beast",
     "subType": "Privateer",
     "subTypes": [
       "Privateer",
@@ -559,7 +559,7 @@
     "name": "Salt-Tattooed Coast-Brother",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Privateer",
+    "typeLine": "Creature \u2014 Privateer",
     "subType": "Privateer",
     "subTypes": [
       "Privateer"
@@ -615,7 +615,7 @@
     "name": "First Trade on the Sandbar",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Privateer",
+    "typeLine": "Creature \u2014 Privateer",
     "subType": "Privateer",
     "subTypes": [
       "Privateer"
@@ -653,7 +653,7 @@
     "name": "The Circuit Judge",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Marshal",
+    "typeLine": "Creature \u2014 Marshal",
     "subType": "Marshal",
     "subTypes": [
       "Marshal"
@@ -691,7 +691,7 @@
     "name": "Riders of the Long Circuit",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Marshal",
+    "typeLine": "Creature \u2014 Marshal",
     "subType": "Marshal",
     "subTypes": [
       "Marshal"
@@ -711,7 +711,7 @@
     "name": "Cacao for the Book",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Marshal",
+    "typeLine": "Creature \u2014 Marshal",
     "subType": "Marshal",
     "subTypes": [
       "Marshal"
@@ -731,7 +731,7 @@
     "name": "Thunder-Lance War-Painter",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider",
+    "typeLine": "Creature \u2014 Raider",
     "subType": "Raider",
     "subTypes": [
       "Raider"
@@ -751,7 +751,7 @@
     "name": "Masked Lord of the Green Court",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker",
+    "typeLine": "Creature \u2014 Greenwalker",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker"
@@ -771,7 +771,7 @@
     "name": "Boarding-Lieutenant of the Brethren",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Privateer",
+    "typeLine": "Creature \u2014 Privateer",
     "subType": "Privateer",
     "subTypes": [
       "Privateer"
@@ -791,7 +791,7 @@
     "name": "The Marshal's Sergeant",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Marshal",
+    "typeLine": "Creature \u2014 Marshal",
     "subType": "Marshal",
     "subTypes": [
       "Marshal"
@@ -811,7 +811,7 @@
     "name": "Deathless Champion of the Lake Court",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor",
+    "typeLine": "Creature \u2014 Ancestor",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor"
@@ -831,7 +831,7 @@
     "name": "River-Horn Serpent",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider Beast",
+    "typeLine": "Creature \u2014 Raider Beast",
     "subType": "Raider",
     "subTypes": [
       "Raider",
@@ -852,7 +852,7 @@
     "name": "Night-Road Xolo",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor Beast",
+    "typeLine": "Creature \u2014 Ancestor Beast",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor",
@@ -873,7 +873,7 @@
     "name": "Dusk-Wing Bat Spirit",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker Spirit",
+    "typeLine": "Creature \u2014 Greenwalker Spirit",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker",
@@ -894,7 +894,7 @@
     "name": "The Oracle Macaw",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Privateer Beast",
+    "typeLine": "Creature \u2014 Privateer Beast",
     "subType": "Privateer",
     "subTypes": [
       "Privateer",
@@ -906,7 +906,7 @@
     "attack": "1",
     "defense": "3",
     "ruleText": "Use: Draw one random card from your faction's pool.",
-    "flavorText": "It repeats what it hears — a hundred years later.",
+    "flavorText": "It repeats what it hears \u2014 a hundred years later.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -915,7 +915,7 @@
     "name": "Tallgrass Gopher Scout",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider Beast",
+    "typeLine": "Creature \u2014 Raider Beast",
     "subType": "Raider",
     "subTypes": [
       "Raider",
@@ -936,7 +936,7 @@
     "name": "Marigold Ember-Mouse",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor Beast",
+    "typeLine": "Creature \u2014 Ancestor Beast",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor",
@@ -957,7 +957,7 @@
     "name": "Orchid Tree-Frog",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker Beast",
+    "typeLine": "Creature \u2014 Greenwalker Beast",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker",
@@ -978,7 +978,7 @@
     "name": "Cacao-Pod Crab",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Privateer Beast",
+    "typeLine": "Creature \u2014 Privateer Beast",
     "subType": "Privateer",
     "subTypes": [
       "Privateer",
@@ -999,7 +999,7 @@
     "name": "Prairie-Dog Deputy",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Marshal Beast",
+    "typeLine": "Creature \u2014 Marshal Beast",
     "subType": "Marshal",
     "subTypes": [
       "Marshal",
@@ -1020,7 +1020,7 @@
     "name": "War-Chief of the Plains",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider",
+    "typeLine": "Creature \u2014 Raider",
     "subType": "Raider",
     "subTypes": [
       "Raider"
@@ -1040,7 +1040,7 @@
     "name": "Steward of the Sunken Court",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor",
+    "typeLine": "Creature \u2014 Ancestor",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor"
@@ -1060,7 +1060,7 @@
     "name": "Rootmother of the Grove",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker",
+    "typeLine": "Creature \u2014 Greenwalker",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker"
@@ -1080,7 +1080,7 @@
     "name": "Captain of the Free Flag",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Privateer",
+    "typeLine": "Creature \u2014 Privateer",
     "subType": "Privateer",
     "subTypes": [
       "Privateer"
@@ -1100,7 +1100,7 @@
     "name": "The Marshal's Major",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Marshal",
+    "typeLine": "Creature \u2014 Marshal",
     "subType": "Marshal",
     "subTypes": [
       "Marshal"
@@ -1120,7 +1120,7 @@
     "name": "Shield-Bearers of the Plains",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider",
+    "typeLine": "Creature \u2014 Raider",
     "subType": "Raider",
     "subTypes": [
       "Raider"
@@ -1140,7 +1140,7 @@
     "name": "Bone-Drummers of the Lake",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor",
+    "typeLine": "Creature \u2014 Ancestor",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor"
@@ -1178,7 +1178,7 @@
     "name": "Twin-Rattle Dancer",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider",
+    "typeLine": "Creature \u2014 Raider",
     "subType": "Raider",
     "subTypes": [
       "Raider"
@@ -1216,7 +1216,7 @@
     "name": "Eagle Dancer Descending",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor",
+    "typeLine": "Creature \u2014 Ancestor",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor"
@@ -1227,7 +1227,7 @@
     "attack": "2",
     "defense": "1",
     "ruleText": "Flying, charge.",
-    "flavorText": "It lands the way the dance ends — all at once.",
+    "flavorText": "It lands the way the dance ends \u2014 all at once.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -1236,7 +1236,7 @@
     "name": "Vine-Swing Runner",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker",
+    "typeLine": "Creature \u2014 Greenwalker",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker"
@@ -1256,7 +1256,7 @@
     "name": "Acrobat of the Green Court",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker",
+    "typeLine": "Creature \u2014 Greenwalker",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker"
@@ -1276,7 +1276,7 @@
     "name": "Rigging Runner",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Privateer",
+    "typeLine": "Creature \u2014 Privateer",
     "subType": "Privateer",
     "subTypes": [
       "Privateer"
@@ -1386,7 +1386,7 @@
     "name": "The Feathered Serpent",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker Spirit",
+    "typeLine": "Creature \u2014 Greenwalker Spirit",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker",
@@ -1425,7 +1425,7 @@
     "name": "The Lord of One Dark House",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor",
+    "typeLine": "Creature \u2014 Ancestor",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor"
@@ -1535,7 +1535,7 @@
     "name": "The Prize Galleon",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Privateer Ship",
+    "typeLine": "Creature \u2014 Privateer Ship",
     "subType": "Privateer",
     "subTypes": [
       "Privateer",
@@ -1556,7 +1556,7 @@
     "name": "The Posse's Ring",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Marshal",
+    "typeLine": "Creature \u2014 Marshal",
     "subType": "Marshal",
     "subTypes": [
       "Marshal"
@@ -2026,7 +2026,7 @@
     "name": "The Drowned Press-Gang",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor Privateer",
+    "typeLine": "Creature \u2014 Ancestor Privateer",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor",
@@ -2047,7 +2047,7 @@
     "name": "Scout of the Two Banners",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Marshal Raider",
+    "typeLine": "Creature \u2014 Marshal Raider",
     "subType": "Marshal",
     "subTypes": [
       "Marshal",
@@ -2059,7 +2059,7 @@
     "attack": "1",
     "defense": "2",
     "ruleText": "Charge.",
-    "flavorText": "One land, two banners — and one rider holding both reins.",
+    "flavorText": "One land, two banners \u2014 and one rider holding both reins.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -2086,7 +2086,7 @@
     "name": "The Shore Salvagers",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Privateer Raider",
+    "typeLine": "Creature \u2014 Privateer Raider",
     "subType": "Privateer",
     "subTypes": [
       "Privateer",
@@ -2215,7 +2215,7 @@
     "name": "The Smuggler's Tide",
     "faction": "houseOfNobles",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -2235,7 +2235,7 @@
     "name": "The Court Rises",
     "faction": "darkLegion",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -2255,7 +2255,7 @@
     "name": "The Green Swallows the Road",
     "faction": "gaian",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -2383,7 +2383,7 @@
     "name": "The Old Bull of the Tall Grass",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider Beast",
+    "typeLine": "Creature \u2014 Raider Beast",
     "subType": "Raider",
     "subTypes": [
       "Raider",
@@ -2458,7 +2458,7 @@
     "name": "The Brass Hawk",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Marshal Beast",
+    "typeLine": "Creature \u2014 Marshal Beast",
     "subType": "Marshal",
     "subTypes": [
       "Marshal",
@@ -2497,7 +2497,7 @@
     "name": "The Offering at the Stair",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor",
+    "typeLine": "Creature \u2014 Ancestor",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor"
@@ -2553,7 +2553,7 @@
     "name": "Fire-Drive Runner",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Raider",
+    "typeLine": "Creature \u2014 Raider",
     "subType": "Raider",
     "subTypes": [
       "Raider"
@@ -2573,7 +2573,7 @@
     "name": "The Smoke Dancer",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ancestor",
+    "typeLine": "Creature \u2014 Ancestor",
     "subType": "Ancestor",
     "subTypes": [
       "Ancestor"
@@ -2593,7 +2593,7 @@
     "name": "Cane-Fire Keeper",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Greenwalker",
+    "typeLine": "Creature \u2014 Greenwalker",
     "subType": "Greenwalker",
     "subTypes": [
       "Greenwalker"
@@ -2613,7 +2613,7 @@
     "name": "The Torch Galleon",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Privateer",
+    "typeLine": "Creature \u2014 Privateer",
     "subType": "Privateer",
     "subTypes": [
       "Privateer"
@@ -2633,7 +2633,7 @@
     "name": "The Scorch Line",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Marshal",
+    "typeLine": "Creature \u2014 Marshal",
     "subType": "Marshal",
     "subTypes": [
       "Marshal"
@@ -2661,7 +2661,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "The enemy city catches fire — 50% chance of inflicting the burning condition.",
+    "ruleText": "The enemy city catches fire \u2014 50% chance of inflicting the burning condition.",
     "flavorText": "One spark, dry stalks, and the whole plain is a lamp.",
     "artist": "",
     "artworkLicensor": ""
@@ -2679,7 +2679,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "The enemy city catches fire — 50% chance of inflicting the burning condition.\nDeal 2 damage to the enemy castle.",
+    "ruleText": "The enemy city catches fire \u2014 50% chance of inflicting the burning condition.\nDeal 2 damage to the enemy castle.",
     "flavorText": "The gods took the smoke and left the fire.",
     "artist": "",
     "artworkLicensor": ""
@@ -2733,7 +2733,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Use: The enemy city catches fire — 50% chance of inflicting the burning condition.",
+    "ruleText": "Use: The enemy city catches fire \u2014 50% chance of inflicting the burning condition.",
     "flavorText": "Stick, cord, and patience: the oldest law of light.",
     "artist": "",
     "artworkLicensor": ""
@@ -2743,7 +2743,7 @@
     "name": "The Bear Mother of the Plains",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Patron Spirit",
+    "typeLine": "Creature \u2014 Patron Spirit",
     "subType": "Patron",
     "subTypes": [
       "Patron",
@@ -2764,7 +2764,7 @@
     "name": "The Death Lord of the Marigold Court",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Patron Spirit",
+    "typeLine": "Creature \u2014 Patron Spirit",
     "subType": "Patron",
     "subTypes": [
       "Patron",
@@ -2785,7 +2785,7 @@
     "name": "The Green Jaguar of the Grove",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Patron Spirit",
+    "typeLine": "Creature \u2014 Patron Spirit",
     "subType": "Patron",
     "subTypes": [
       "Patron",
@@ -2806,7 +2806,7 @@
     "name": "The Blue Deity of the Cove",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Patron Spirit",
+    "typeLine": "Creature \u2014 Patron Spirit",
     "subType": "Patron",
     "subTypes": [
       "Patron",
@@ -2827,7 +2827,7 @@
     "name": "Jade Collar, Beast",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Conqueror",
+    "typeLine": "Creature \u2014 Conqueror",
     "subType": "Conqueror",
     "subTypes": [
       "Conqueror"
@@ -2853,7 +2853,7 @@
     "name": "War Drum, Tiponi",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Conqueror",
+    "typeLine": "Creature \u2014 Conqueror",
     "subType": "Conqueror",
     "subTypes": [
       "Conqueror"
@@ -2879,7 +2879,7 @@
     "name": "No Flag, Red",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Conqueror",
+    "typeLine": "Creature \u2014 Conqueror",
     "subType": "Conqueror",
     "subTypes": [
       "Conqueror"
@@ -2905,7 +2905,7 @@
     "name": "Falling Eagle, Shadow",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Conqueror",
+    "typeLine": "Creature \u2014 Conqueror",
     "subType": "Conqueror",
     "subTypes": [
       "Conqueror"
@@ -2931,7 +2931,7 @@
     "name": "Shooting Star, White",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Conqueror",
+    "typeLine": "Creature \u2014 Conqueror",
     "subType": "Conqueror",
     "subTypes": [
       "Conqueror"
@@ -2946,6 +2946,60 @@
     "artist": "",
     "artworkLicensor": "",
     "variantOf": "ab3fe4b8-0695-46fb-af4c-aa87f026ff8d",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "c8a643cb-8d26-4173-a5ff-b76082e20f9d",
+    "name": "The Feathered Serpent",
+    "faction": "gaian",
+    "type": "Creature",
+    "typeLine": "Creature \u2014 Greenwalker Spirit",
+    "subType": "Greenwalker",
+    "subTypes": [
+      "Greenwalker",
+      "Spirit"
+    ],
+    "cost": 5,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "4",
+    "defense": "4",
+    "ruleText": "Flying, tide.",
+    "flavorText": "Where it flies, the year begins on time.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "959253ac-936b-4efa-b886-0b8d10f8a8d6",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "1ceee3c8-ff0f-498d-9543-bb375ec2708a",
+    "name": "The Oracle Macaw",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature \u2014 Privateer Beast",
+    "subType": "Privateer",
+    "subTypes": [
+      "Privateer",
+      "Beast"
+    ],
+    "cost": 3,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "3",
+    "ruleText": "Use: Draw one random card from your faction's pool.",
+    "flavorText": "It repeats what it hears \u2014 a hundred years later.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "dd856385-dd40-470d-9ac8-91660b04619c",
     "treatment": "full-art",
     "obtainability": "booster",
     "tags": [
