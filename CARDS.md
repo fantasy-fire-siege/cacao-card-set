@@ -1,6 +1,6 @@
 # Every card of Cacao
 
-154 cards, in faction and type order. The name links the card's printed
+157 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -63,6 +63,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [War Paint of the Plains](print/cacao/c35b4790-da2d-4ea4-8d1d-a48ee62346cc.webp) | Red Banner | Enchantment | 3 | — | uncommon |
 | [Ballcourt of the Twins](print/cacao/7f578159-6e84-4392-bc73-0d67794d5077.webp) | Gaian | City | — | wall 7 | uncommon |
 | [Cenote of Echoes](print/cacao/0618f291-386b-4c37-8da4-f192ed609cf2.webp) | Gaian | City | — | wall 7 | common |
+| [Cenote of Echoes](print/cacao/056d06fa-12f3-4c27-b0e5-fc3c576d6c41.webp) | Gaian | City | — | wall 7 | common |
 | [The Hedge That Wakes](print/cacao/c3791f9d-2f4a-4b52-8a9a-8a15dcde6adc.webp) | Gaian | City | — | wall 7 | uncommon |
 | [Acrobat of the Green Court](print/cacao/a32fbf8e-b488-4390-b285-34c1510ae9be.webp) | Gaian | Creature — Greenwalker | 2 | 1/2 | common |
 | [Cane-Fire Keeper](print/cacao/3a7cd476-092f-40a4-8873-b377773f797e.webp) | Gaian | Creature — Greenwalker | 3 | 2/2 | uncommon |
@@ -93,7 +94,9 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Ribbon-Dance of the Two Courts](print/cacao/66d8875c-1048-4ef9-8650-607d3b0ba973.webp) | Gaian | Enchantment | 2 | — | uncommon |
 | [The Ceiba That Walks](print/cacao/5c014afb-8d0d-4d5e-b00a-c0f3b969f92e.webp) | Gaian | Enchantment | 4 | — | uncommon |
 | [Council of the Free Flag](print/cacao/bfb3442f-3a0d-4a0b-ac9b-c430fef11e5e.webp) | House of Nobles | City | — | wall 8 | uncommon |
+| [Council of the Free Flag](print/cacao/d9b8d620-94f9-40c8-a7a1-8f985fbf8a71.webp) | House of Nobles | City | — | wall 8 | uncommon |
 | [Cove of the Free Flag](print/cacao/1daf4beb-640f-4e2c-9227-22f1efe25fcf.webp) | House of Nobles | City | — | wall 6 | uncommon |
+| [Cove of the Free Flag](print/cacao/09d3ee00-21c4-42e9-bd6e-3a114c7292bb.webp) | House of Nobles | City | — | wall 6 | uncommon |
 | [Market of a Hundred Flags](print/cacao/61b24abb-e809-4843-97a4-7ce1653174e9.webp) | House of Nobles | City | — | wall 7 | common |
 | [The Quiet Anchorage](print/cacao/821b8326-cb15-425a-9537-2d92a6ba7233.webp) | House of Nobles | City | — | wall 7 | uncommon |
 | [Boarding-Lieutenant of the Brethren](print/cacao/5f43feaf-ddcb-437b-8ed4-bc8f2e573bd0.webp) | House of Nobles | Creature — Privateer | 3 | 2/2 | uncommon |

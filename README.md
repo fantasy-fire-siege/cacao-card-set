@@ -283,6 +283,15 @@ obtainable only outside the draft pools. They release into the game's
 feed one a day. [`docs/manifest_special.md`](docs/manifest_special.md)
 carries the drop's manifest: the mapping, the treatment and the brief.
 
+## The towns' anime drop
+
+Three more special versions ride beside them (0.18.0): the three ranked
+cities of the set — the **Council of the Free Flag**, the **Cove of the
+Free Flag** and the **Cenote of Echoes** wear anime art. The same
+cities, identical play data, printed full-art, tagged `anime`,
+booster-only; the feed drips them behind the Conquerors and the chibi
+pair.
+
 ## Play it in the game
 
 Add this repository to the game's `sets.json` and run
