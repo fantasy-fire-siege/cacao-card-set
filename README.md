@@ -292,6 +292,17 @@ cities, identical play data, printed full-art, tagged `anime`,
 booster-only; the feed drips them behind the Conquerors and the chibi
 pair.
 
+## The full-art twin drop
+
+The twin pass (0.19.0): every remaining homeland city, every card that
+wears anime art, and six identity stand-outs — the Smoking Mirror, the
+Lord of One Dark House, the three tribal lords and the Eagle and Jaguar
+Knights — also wear their own art full-art now: the same artwork
+copied, identical play data, booster-only, no tags. The packs draw them
+beside the anime specials.
+[`docs/manifest_full-art.md`](docs/manifest_full-art.md) carries the
+mapping.
+
 ## Play it in the game
 
 Add this repository to the game's `sets.json` and run
